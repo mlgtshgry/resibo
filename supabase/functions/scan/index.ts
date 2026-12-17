@@ -8,7 +8,7 @@
 import Anthropic from "npm:@anthropic-ai/sdk@1.15.0";
 import { createClient } from "npm:@supabase/supabase-js@2.119.2";
 
-const CATEGORIES = ["Food and dining", "Groceries", "Transport and fuel", "Bills and utilities", "Load and internet", "Rent and home", "Health", "Shopping", "Education", "Family and padala", "Travel and fun", "Government and fees", "Loan payments", "Other"];
+const CATEGORIES = ["Food and dining", "Groceries", "Transport and fuel", "Bills and utilities", "Load and internet", "Rent and home", "Health", "Shopping", "Education", "Family and padala", "Travel and fun", "Government and fees", "Insurance", "Loan payments", "Other"];
 const IMAGE_TYPES = ["image/jpeg", "image/png", "image/webp"] as const;
 type ImageType = typeof IMAGE_TYPES[number];
 

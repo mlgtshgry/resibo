@@ -24,7 +24,7 @@ const nice = (d) => at(d).toLocaleDateString("en-US", { weekday: "short", month:
 function book(docs) {
   const plan = docs.plan ?? {}, cfg = plan.cfg ?? null, best = {};
   const accts = Object.values(docs.accounts ?? {}).filter(Boolean), pl = Object.values(plan).filter((v) => v?.id);
-  const bills = pl.filter((v) => !v.k || v.k === "loan"), goals = pl.filter((v) => v.k === "goal");
+  const bills = pl.filter((v) => !v.k || v.k === "loan" || v.k === "ins"), goals = pl.filter((v) => v.k === "goal");
   for (const k in docs) if (k.startsWith("m-")) for (const t of Object.values(docs[k] ?? {})) if (t && (!best[t.id] || best[t.id].u < t.u)) best[t.id] = t;
   const tx = Object.values(best);
   const eff = (t, id) => (t.a === id ? (t.ty === "i" || t.ty === "r" || t.ty === "u" && t.dir === "owe" ? t.c : -t.c) : 0) + ("tg".includes(t.ty) && t.b === id ? t.c : 0);
@@ -34,6 +34,10 @@ function book(docs) {
   const repaid = (id) => tx.reduce((s, t) => s + ("rp".includes(t.ty) && t.ref === id ? t.c : 0), 0);
   function unpaid(b, until) {
     const out = [];
+    if (b.k === "ins") {
+      for (let m = b.f, d; (d = dueOn(m, b.day)) < until && (!b.by || d <= b.by); m = addMo(m, b.ev)) if (!tx.some((t) => t.bill === b.id && t.per === m)) out.push({ b, per: m, d });
+      return out;
+    }
     for (let m = b.f || b.s.slice(0, 7), i = 0; i < (b.f ? b.left : 1e4) && dueOn(m, b.day) < until; i++, m = addMo(m, 1)) {
       const d = dueOn(m, b.day);
       if ((b.f || d >= b.s) && !tx.some((t) => t.bill === b.id && t.per === m)) out.push({ b, per: m, d });

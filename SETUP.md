@@ -75,7 +75,7 @@ There are no keys to copy. The function makes its own.
 
 You get at most one notification a day, for:
 
-- bills, loans and utang coming due or overdue, until you mark them paid
+- bills, loans, insurance and utang coming due or overdue, until you mark them paid
 - sweldo day, if you've set your sweldo
 - running short in the next 14 days, if you've entered how much your sweldo is
 

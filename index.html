@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Resibo money tracker</title>
-<meta name="claude:search" content="A personal finance app for the Philippines, made for a phone. A person adds banks, e-wallets and cash, then photographs an official receipt (OR) to log it under a category. It looks like a native phone app, with white cards on a soft gradient and a floating tab bar. A gradient card on Home shows how much is safe to spend each day until the next sweldo (payday) after bills, and a month calendar marks daily spending, due dates and paydays. Home has three views. Overview shows where the month is heading and a few heads-ups, Stats shows spending by category, money in and out, weekdays, top stores and balance, and Forecast predicts the month end, each category, next month, savings dates and whether money will last the next 60 days (Kaya ba). A settings sheet changes the accent color and light or dark mode. People can add their own categories with an icon and color. Restaurant receipts can be split KKB, with a list of who still owes. A Plan tab holds category budgets, savings targets, housing, car and other loans, utang both ways, and grocery prices remembered from receipts. A line graph compares spending with last month, each account has its own page with a balance graph, a saved entry opens as a paper receipt, and a monthly recap (buod ng buwan) sums up what came in and out. New entries use a number keypad and category icons. History is searchable. Also called a budget app, expense tracker, receipt scanner or bill splitter.">
+<meta name="claude:search" content="A personal finance app for the Philippines, made for a phone. A person adds banks, e-wallets and cash, then photographs an official receipt (OR) to log it under a category. It looks like a native phone app, with white cards on a soft gradient and a floating tab bar. A gradient card on Home shows how much is safe to spend each day until the next sweldo (payday) after bills, and a month calendar marks daily spending, due dates and paydays. Home has three views. Overview shows where the month is heading and a few heads-ups, Stats shows spending by category, money in and out, weekdays, top stores and balance, and Forecast predicts the month end, each category, next month, savings dates and whether money will last the next 60 days (Kaya ba). People can split each sweldo by percent into needs, wants and savings targets, and keep track of insurance premiums, coverage and grace periods. A settings sheet changes the accent color and light or dark mode. People can add their own categories with an icon and color. Restaurant receipts can be split KKB, with a list of who still owes. A Plan tab holds category budgets, savings targets, housing, car and other loans, utang both ways, and grocery prices remembered from receipts. A line graph compares spending with last month, each account has its own page with a balance graph, a saved entry opens as a paper receipt, and a monthly recap (buod ng buwan) sums up what came in and out. New entries use a number keypad and category icons. History is searchable. Also called a budget app, expense tracker, receipt scanner or bill splitter.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-title" content="Resibo">
 <meta name="theme-color" content="#f3f2fc">
@@ -159,8 +159,11 @@ select{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),l
 .plan{padding:14px 0;border-bottom:1px solid var(--line)}.plan:last-child{border:0}
 .plan .grow{display:block;width:100%}.plan b{font-weight:600;overflow-wrap:anywhere}.plan .chips{margin-top:10px}
 .group2{font-weight:600;font-size:15px;color:var(--mute);padding-top:16px}
+.spb{display:flex;gap:2px;height:14px;border-radius:7px;overflow:hidden;margin:12px 0 4px}.spb i,.sw{background:color-mix(in srgb,var(--act) var(--k),var(--bg))}.sw{width:12px;height:12px;border-radius:4px;flex:none;display:inline-block;position:relative;top:-4px}.cat .sw{align-self:center}
+.spr{display:grid;grid-template-columns:minmax(0,1fr) 84px 44px;gap:8px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line)}.spr input,.spr select{margin:0;width:100%;min-width:0}.spr select{grid-column:1/-1}.spr .pc{position:relative}.spr .pc input{padding-right:30px;text-align:right}.spr .pc span{position:absolute;right:12px;top:50%;transform:translateY(-50%);color:var(--mute)}
+.shr{padding:13px 0;border-bottom:1px solid var(--line)}.shr .row b{font-weight:600}.shr input{width:140px;text-align:right;margin:0}.shr .small{display:block;margin-top:3px}
 .hint{font-size:14px;color:var(--mute);margin-top:8px}
-.bl{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:10px;align-items:center;margin-top:10px}.bl input{margin:0}.bl .small{display:block;font-weight:500}
+.bl{display:grid;grid-template-columns:minmax(0,1fr) 128px;gap:10px;align-items:center;margin-top:10px}.bl input,.bl select{margin:0;width:100%}.bl .small{display:block;font-weight:500}
 .sums button.row{width:100%;text-align:left;border-radius:0}
 .px{padding:14px 0;border-bottom:1px solid var(--line)}.px b{overflow-wrap:anywhere}.px .row{font-size:15px;padding-top:4px}
 .f2{display:grid;grid-template-columns:minmax(0,1fr) auto 44px;gap:8px;align-items:center;padding:6px 0}.f2 span{overflow-wrap:anywhere}.f2 .x{background:none}
@@ -180,10 +183,10 @@ select{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),l
 .paper{background:var(--soft);margin:14px -20px 0;padding:20px 16px 22px}.paper>div{background:var(--bg);border-radius:24px 24px 0 0;padding:24px 20px 34px}.paper .top{display:grid;justify-items:center;text-align:center;gap:6px}.paper hr{border:0;border-top:2px dashed var(--line);margin:14px 0 8px}.paper .row{padding:5px 0;align-items:baseline}.paper .row>:last-child{text-align:right;overflow-wrap:anywhere}.paper .row span:first-child{color:var(--mute)}.paper .its span:first-child{color:inherit}
 .more{width:100%;text-align:left;border-top:1px solid var(--line);margin-top:18px;padding:12px 0}
 #dTx .sheet{padding-bottom:0}.ah{display:flex;justify-content:center;align-items:baseline;margin-top:8px;font-size:50px;line-height:1;font-weight:500;letter-spacing:-.04em;cursor:text}.ah .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.ah #amt{display:block;width:1.2ch;max-width:calc(100% - 40px);border:0;border-radius:6px;font-size:50px;line-height:1;min-height:56px;padding:0;margin:0;background:none;caret-color:var(--act)}.ah #amt:focus-visible{outline:0}
-#dTx .seg{margin-top:8px}
+#dTx .seg{margin-top:8px}#fIns .two{align-items:end}
 .cg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:4px;margin-top:8px}.cg button{display:grid;justify-items:center;align-content:start;gap:5px;font-size:13px;line-height:1.15;font-weight:600;padding:5px 0}.cpick{display:grid;grid-template-columns:repeat(6,minmax(44px,1fr));gap:8px;justify-items:center;margin-top:8px}.cpick button{border-radius:12px;padding:0}.cpick [aria-pressed=true] .tile{outline:3px solid var(--act);outline-offset:2px}.cg [aria-checked=true]{font-weight:600}.cg [aria-checked=true] .tile{outline:3px solid var(--act);outline-offset:2px}
 .pickA{position:relative;display:flex;align-items:center;gap:12px;border:1.5px solid var(--line);border-radius:18px;padding:8px 12px;margin-top:12px}.pickA:focus-within{outline:3px solid var(--ink);outline-offset:2px}.pickA>span:nth-child(2){flex:1}.pickA small{display:block;font-size:13px;font-weight:500;color:var(--mute)}.pickA b{overflow-wrap:anywhere}.pickA select{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0}.pickA>u{font-size:14px}
-#mo{margin-top:14px}#mo>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:600;cursor:pointer;list-style:none;border-top:1px solid var(--line)}#mo>summary::-webkit-details-marker{display:none}#mo>summary svg{transition:transform .15s}#mo[open]>summary svg{transform:rotate(180deg)}
+:is(#mo,#spMore){margin-top:14px}:is(#mo,#spMore)>summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;gap:10px;font-weight:600;cursor:pointer;list-style:none;border-top:1px solid var(--line)}:is(#mo,#spMore)>summary::-webkit-details-marker{display:none}:is(#mo,#spMore)>summary svg{transition:transform .15s}:is(#mo,#spMore)[open]>summary svg{transform:rotate(180deg)}
 .foot{position:sticky;bottom:0;background:var(--bg);margin:8px -20px 0;padding:10px 20px calc(12px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line);z-index:2}.foot .err{margin:0 0 8px}.foot .acts{margin-top:8px}
 #keys{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}#keys button{height:46px;border-radius:16px;background:var(--soft);font-size:22px;font-weight:500;display:grid;place-items:center;user-select:none;-webkit-user-select:none}#keys button:active{background:var(--line)}
 .bh{background:var(--grad);color:var(--onac);padding:26px 20px 24px;margin:-26px -20px 0}.bh .x{background:none}.bh h2{font-size:clamp(38px,12vw,52px);line-height:1.1;font-weight:500;letter-spacing:-.04em;margin-top:10px}.bh p{font-size:18px;font-weight:600;margin-top:6px}.bh :focus-visible{outline-color:currentColor}
@@ -275,6 +278,7 @@ const Look=(()=>{
   </div></div>
   <div class="in"><p class="warn" id="status" role="status">Loading your saved data…</p>
     <div class="warn" id="payday" hidden><b id="payText"></b><div class="chips"><button class="btn" id="logPay">Log sweldo</button><button class="btn alt" id="payGot">Already in my balance</button></div></div></div>
+  <div class="in"><div class="warn" id="splitNew" hidden><b id="splitText"></b><div class="chips"><button class="btn" id="splitSee">Split it</button><button class="btn alt" id="splitNo">Not this time</button></div></div></div>
   <div class="in"><div class="warn" id="buodNew" hidden><b id="buodText"></b><div class="chips"><button class="btn" id="buodSee">See it</button><button class="btn alt" id="buodNo">Not now</button></div></div></div>
   <section class="in stp" id="setSec" hidden><div class="row"><h2>Set up Resibo</h2><b id="setN" class="num"></b></div><div id="setBar" style="margin-top:10px"></div><div id="setList"></div><button class="btn alt" id="setHide" style="margin-top:14px">Hide this list</button></section>
   <section class="in" id="mSec" hidden><div class="row"><h2 id="mT"></h2><button class="btn alt" data-hv="fore" style="flex:none">See why</button></div><div id="mTop"></div></section>
@@ -324,8 +328,10 @@ const Look=(()=>{
 
 <main id="v-plan" hidden>
   <div class="in"><div class="head"><h1>Plan</h1></div>
+    <section class="pl"><div class="row"><h2>Sweldo split</h2><button class="btn alt" id="setSplit">Set split</button></div><div id="split"></div></section>
     <section class="pl"><div class="row"><h2>Budgets</h2><button class="btn alt" id="setBudget">Set budgets</button></div><div id="budgets"></div></section>
     <section class="pl"><div class="row"><h2>Savings targets</h2><button class="btn alt" id="addGoal">Add target</button></div><div id="goals"></div></section>
+    <section class="pl"><div class="row"><h2>Insurance</h2><button class="btn alt" id="addIns">Add insurance</button></div><div id="insur"></div></section>
     <section class="pl"><div class="row"><h2>Loans</h2><button class="btn alt" id="addLoan">Add loan</button></div><div id="loans"></div></section>
     <section class="pl"><div class="row"><h2>Utang</h2><button class="btn alt" id="addDebt">Add utang</button></div><div id="debts"></div></section>
     <section class="pl"><div class="row"><h2>Item prices</h2><button class="btn alt" id="seePx" hidden>See prices</button></div><p class="empty" id="pxInfo"></p></section>
@@ -345,7 +351,7 @@ const Look=(()=>{
       <p class="err" id="ntErr" role="alert" hidden></p>
       <div class="chips" style="margin-top:14px"><button class="btn" id="ntGo" hidden>Turn on notifications</button><button class="btn alt" id="ntTest" hidden>Send a test</button><button class="btn bad" id="ntOff" hidden>Turn off on this phone</button></div></section>
     <section class="pl"><h2>Your data</h2>
-      <p class="small mute" style="max-width:60ch">A full backup has everything: accounts, entries, budgets, loans, savings, utang, bills and sweldo. Keep it private, since anyone who opens the file can read it.</p>
+      <p class="small mute" style="max-width:60ch">A full backup has everything: accounts, entries, budgets, loans, insurance, savings, utang, bills and sweldo. Keep it private, since anyone who opens the file can read it.</p>
       <div class="chips" style="margin-top:14px"><button class="btn" id="backup" hidden>Save full backup</button><button class="btn alt" id="restore">Restore a backup</button></div>
       <div id="me" hidden style="margin-top:24px"><p>Signed in as <b id="meMail" style="overflow-wrap:anywhere"></b></p><div class="chips"><button class="btn alt" id="chPw">Change password</button><button class="btn bad" id="signOut">Sign out</button></div></div>
     </section>
@@ -415,6 +421,38 @@ const Look=(()=>{
   <label>New password, at least 10 characters<input id="pw1" type="password" autocomplete="new-password"></label>
   <p class="err" id="pwErr" role="alert" hidden></p>
   <div class="acts"><button class="btn" id="pwGo" style="flex:1">Save password</button></div>
+</form></dialog>
+
+<dialog id="dSplit" aria-labelledby="spT"><form class="sheet" id="fSplit" novalidate>
+  <div class="row"><h2 id="spT">Split my sweldo</h2><button type="button" class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <p class="hint">Start from a common split, then change it to fit you.</p>
+  <div class="seg" id="spSeg" role="group" aria-label="Common splits"><button type="button" data-ps="0">50/30/20</button><button type="button" data-ps="1">60/20/20</button><button type="button" data-ps="2">70/20/10</button></div>
+  <div id="spList"></div>
+  <button type="button" class="btn alt" id="spAdd" style="margin-top:12px">Add a part</button>
+  <div class="row end" style="margin-top:14px"><span>Adds up to</span><b class="num" id="spSum"></b></div><p class="hint" id="spHint" role="status"></p>
+  <details id="spMore"><summary><span>What counts as each part</span><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></summary><div id="spCats"></div></details>
+  <p class="err" id="spErr" role="alert" hidden></p>
+  <div class="acts"><button class="btn" id="spSave" style="flex:1">Save</button><button type="button" class="btn bad" id="spOff">Turn off</button></div>
+</form></dialog>
+
+<dialog id="dShare" aria-labelledby="shT"><form class="sheet" id="fShare" novalidate>
+  <div class="row"><h2 id="shT">Split this sweldo</h2><button type="button" class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <p class="hint" id="shSub"></p><div id="shList"></div>
+  <p class="hint" id="shHint"></p><p class="err" id="shErr" role="alert" hidden></p>
+  <div class="acts"><button class="btn" id="shGo" style="flex:1"></button><button type="button" class="btn alt" id="shNo">Not this time</button></div>
+</form></dialog>
+
+<dialog id="dIns" aria-labelledby="inT"><form class="sheet" id="fIns" novalidate>
+  <div class="row"><h2 id="inT">Add insurance</h2><button type="button" class="x" data-close aria-label="Close"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+  <label>Kind of insurance<select id="ik"></select></label>
+  <label>Name<input id="in" maxlength="60" placeholder="Sun Life, Maxicare, Vios insurance" autocomplete="off"></label>
+  <div class="two"><label>Premium (₱)<input id="ic" inputmode="decimal" placeholder="0.00" autocomplete="off"></label><label>Paid every<select id="ie"></select></label>
+  <label>Next payment due<input id="idd" type="date"></label><label>Last payment<input id="iby" type="date"></label></div>
+  <div class="two"><label>Coverage (₱)<input id="icov" inputmode="decimal" placeholder="1000000" autocomplete="off"></label><label>Grace period (days)<input id="igr" inputmode="numeric" placeholder="0" autocomplete="off"></label></div>
+  <p class="hint">Leave “Last payment” empty if it has no end date. Coverage is optional.</p>
+  <p class="hint">The grace period is how long you can pay late before the insurance stops. It’s often 31 days for life insurance, but check your own policy.</p>
+  <p class="err" id="inErr" role="alert" hidden></p>
+  <div class="acts"><button class="btn" id="inSave" style="flex:1">Save</button><button type="button" class="btn bad" id="inDel">Delete</button></div>
 </form></dialog>
 
 <dialog id="dPlan" aria-labelledby="plT"><form class="sheet" id="fPlan" novalidate>
@@ -588,7 +626,7 @@ const BANKS={
 /* which square of the logo picture belongs to each bank; a bank that isn't here shows its short name */
 const LOGO={"Maya Bank":0,"GoTyme Bank":1,"MariBank (formerly SeaBank)":2,"Tonik Digital Bank":3,"UNO Digital Bank":4,"UnionDigital Bank":5,"OFBank (Overseas Filipino Bank)":6,"GCash":7,"Maya Wallet":0,"ShopeePay":8,"GrabPay":9,"Coins.ph":10,"PayPal":11,"PalawanPay":12,"Lazada Wallet":13,"DiskarTech":14,"Beep card":15,"Wise":16,"BDO Unibank":17,"BDO Private Bank":17,"BPI (Bank of the Philippine Islands)":18,"Metrobank":19,"Landbank":20,"PNB (Philippine National Bank)":21,"RCBC":22,"Chinabank":23,"Security Bank":24,"UnionBank":25,"EastWest Bank":26,"AUB (Asia United Bank)":27,"PBCom":28,"Philippine Veterans Bank":29,"Bank of Commerce":30,"CIMB Bank Philippines":31,"CTBC Bank Philippines":32,"Maybank Philippines":33,"HSBC Philippines":34,"Citibank Philippines":35,"Standard Chartered":36,"Bank of China":37,"ANZ":38,"Bank of America":39,"Bangkok Bank":40,"Cathay United Bank":41,"Chang Hwa Commercial Bank":42,"Deutsche Bank":43,"First Commercial Bank":44,"Hua Nan Commercial Bank":45,"Industrial Bank of Korea":46,"ING Bank":47,"JPMorgan Chase":48,"KEB Hana Bank":49,"Mega International Commercial Bank":50,"Mizuho Bank":51,"MUFG Bank":52,"Shinhan Bank":53,"Sumitomo Mitsui Banking Corporation":54,"United Overseas Bank (UOB)":55,"PSBank":56,"Chinabank Savings":57,"City Savings Bank":58,"Sterling Bank of Asia":59,"Philippine Business Bank":60,"BPI Direct BanKo":61,"AllBank":62,"CARD SME Bank":63,"Dungganon Bank":64,"HSBC Savings Bank":34,"Isla Bank":65,"Luzon Development Bank":66,"Malayan Savings Bank":67,"Producers Savings Bank":68,"Queen City Development Bank":69,"BDO Network Bank":17,"EastWest Rural Bank":26,"CARD Bank":70,"Cebuana Lhuillier Bank":71,"OwnBank":72,"Salmon Bank":73,"Top Bank Philippines":74,"AGRIBANK":75,"Camalig Bank":76,"Cantilan Bank":77,"Pag-IBIG MP2":78,"AFPSLAI":79,"PSSLAI":80,"1st Valley Bank":81,"ASPAC Bank":82,"Bangko Kabayan":83,"Bank One Savings":84,"Bank of Makati":85,"Century Savings Bank":86,"Citystate Savings Bank":87,"Equicom Savings Bank":88,"FICO Bank":89,"First Consolidated Bank":90,"GM Bank of Luzon":91,"Hiyas Banking Corporation":92,"Katipunan Bank":93,"LOLC Bank Philippines":94,"MVSM Bank":95,"Pen Bank":96,"Rang-ay Bank":97,"Rizal MicroBank":98,"DBP (Development Bank of the Philippines)":99,"Sun Savings Bank":100,"ICBC Manila":101,"LifeBank":102,"Wealth Development Bank (Woori)":103,"Yuanta Savings Bank":104,"PlanBank":105,"RBT Bank":106};
 const ALL=Object.entries(BANKS).flatMap(([g,l])=>l.map(s=>{const[n,t,c]=s.split('|');return{g,n,t,c:c||'#47525c'}}));
-const OUT=['Food and dining','Groceries','Transport and fuel','Bills and utilities','Load and internet','Rent and home','Health','Shopping','Education','Family and padala','Travel and fun','Government and fees','Loan payments','Other'];
+const OUT=['Food and dining','Groceries','Transport and fuel','Bills and utilities','Load and internet','Rent and home','Health','Shopping','Education','Family and padala','Travel and fun','Government and fees','Insurance','Loan payments','Other'];
 const INC=['Salary','Business','Padala received','Interest and dividends','Refund','Other income'];
 
 /* icon|colour for each category. The same category always keeps its colour. */
@@ -596,7 +634,7 @@ const ICO=Object.fromEntries(Object.entries({
 'Food and dining':'#c2410c|M7 4v7a2 2 0 0 0 4 0V4M9 13v7M16 4c-2 2-2 6 0 8v8|Food','Groceries':'#157a45|M4 5h2l2 10h9l2-7H7M9 19h.01M16 19h.01','Transport and fuel':'#2347d9|M5 16v-4l2-5h10l2 5v4zM5 12h14M8 16v2M16 16v2|Transport',
 'Bills and utilities':'#8a5a00|M13 3 6 13h5l-1 8 7-11h-5z|Bills','Load and internet':'#0b6b8a|M4 10a11 11 0 0 1 16 0M7 13.5a7 7 0 0 1 10 0M10 17a3 3 0 0 1 4 0M12 20h.01|Load','Rent and home':'#47525c|M4 11l8-7 8 7v9H4zM10 20v-6h4v6|Home','Health':'#b3201a|M12 20C5 15 4 11 4 9a4 4 0 0 1 8-1 4 4 0 0 1 8 1c0 2-1 6-8 11z',
 'Shopping':'#a21c6b|M6 8h12l1 12H5zM9 8a3 3 0 0 1 6 0','Education':'#3a37c9|M2 9l10-5 10 5-10 5zM6 11v5c3 3 9 3 12 0v-5','Family and padala':'#8a3a1d|M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6M16 12a2.5 2.5 0 1 0 0-5M2 20c0-4 2-6 6-6s6 2 6 6M16 15c4 0 5 2 5 5|Family','Travel and fun':'#7a3fc4|M4 7h16v3a2 2 0 0 0 0 4v3H4v-3a2 2 0 0 0 0-4z|Fun',
-'Government and fees':'#1f4f8f|M4 9l8-5 8 5zM6 12v5M10 12v5M14 12v5M18 12v5M4 20h16|Fees','Loan payments':'#6b4a12|M4 7h16v10H4zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4|Loans','Other':'#5c6670|M6 12h.01M12 12h.01M18 12h.01',
+'Government and fees':'#1f4f8f|M4 9l8-5 8 5zM6 12v5M10 12v5M14 12v5M18 12v5M4 20h16|Fees','Insurance':'#0f5f6b|M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6zM9 12l2 2 4-4','Loan payments':'#6b4a12|M4 7h16v10H4zM12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4|Loans','Other':'#5c6670|M6 12h.01M12 12h.01M18 12h.01',
 'Salary':'#12704a|M4 8h16v11H4zM9 8V5h6v3M4 13h16','Business':'#1f5fa8|M5 10v10h14V10M3 10l2-6h14l2 6zM10 20v-5h4v5','Padala received':'#8a3a1d|M4 6h16v12H4zM4 7l8 6 8-6|Padala','Interest and dividends':'#157a45|M4 18l6-6 4 3 6-8M15 7h5v5|Interest','Refund':'#0b6b8a|M9 6 4 11l5 5M4 11h10a5 5 0 0 1 0 10h-2','Other income':'#5c6670|M12 5v14M5 12h14|Other',
 '~t':'#47525c|M4 9h14l-4-4M20 15H6l4 4','~u':'#8a3a1d|M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6M2 20c0-4 2-6 6-6s6 2 6 6M17 8v6M14 11h6','~g':'#12704a|M12 21V10M12 10C12 6 9 4 5 4c0 4 3 6 7 6M12 13c0-3 2-5 7-5 0 4-3 6-7 6'}).map(([k,v])=>{const[c,d,t]=v.split('|');return[k,{c,d,t:t||k}]}));
 const svg=d=>`<svg viewBox="0 0 24 24"><path d="${d}"/></svg>`;
@@ -622,7 +660,7 @@ const icoOf=t=>cico(t.ty==='t'?'~t':t.ty==='g'?'~g':'rpu'.includes(t.ty)&&!t.cat
 
 /* state */
 let docs={}, accts=[], tx=[], ready=false, col=null, local=false, tab='home';
-let lookKey='""', goals=[], limits={}, px=null, pctl=null, goalEdit=null, sav=null, loanEdit=null, debt=null;
+let lookKey='""', spl=null, insEdit=null, sf=null, shr=null, goals=[], limits={}, px=null, pctl=null, goalEdit=null, sav=null, loanEdit=null, debt=null;
 let kk=null, S=null, kctl=null, photo=null, payK='s', billEdit=null, paid=null;
 let edit=null, ty='e', acEdit=null, bank=null, card=false, ctl=null, shotUrl=null, undoFn=null, toastT;
 const iso=d=>d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0');
@@ -664,6 +702,8 @@ const lastPay=(p,f)=>paydays(p,f).filter(d=>d<=f).pop();
 /* months of a bill still unpaid and due before `until` */
 function unpaid(b,until){
   const out=[];
+  /* insurance: f is the next month due when it was saved, ev is how many months apart */
+  if(b.k==='ins'){for(let m=b.f,d;(d=dueOn(m,b.day))<until&&(!b.by||d<=b.by);m=addMo(m,b.ev))if(!tx.some(t=>t.bill===b.id&&t.per===m))out.push({b,per:m,d});return out}
   for(let m=b.f||b.s.slice(0,7),i=0;i<(b.f?b.left:1e4)&&dueOn(m,b.day)<until;i++,m=addMo(m,1)){const d=dueOn(m,b.day);if((b.f||d>=b.s)&&!tx.some(t=>t.bill===b.id&&t.per===m))out.push({b,per:m,d})}
   return out;
 }
@@ -748,7 +788,7 @@ function rebuild(){
   const pl=Object.values(docs.plan?.items||{}).filter(v=>v?.id),lk=docs.plan?.items?.look,key=JSON.stringify(lk||'');
   if(key!==lookKey){lookKey=key;if(lk)Look.set(lk)}
   setCats(pl.filter(goodCat));
-  bills=pl.filter(v=>!v.k||v.k==='loan');goals=pl.filter(v=>v.k==='goal').sort((a,b)=>a.n.localeCompare(b.n));
+  bills=pl.filter(v=>!v.k||v.k==='loan'||v.k==='ins');spl=docs.plan?.items?.split||null;goals=pl.filter(v=>v.k==='goal').sort((a,b)=>a.n.localeCompare(b.n));
   limits=Object.fromEntries(Object.entries(docs.plan?.items?.budget?.by||{}).filter(x=>x[1]>0));
   for(const k in docs)if(k.startsWith('m-'))for(const t of Object.values(docs[k].items||{}))
     if(t&&(!best[t.id]||best[t.id].u<t.u))best[t.id]=t;
@@ -1123,8 +1163,10 @@ function eta(g,now=today()){
 function headsUp(now=today(),E=monthEnd(now)){
   const o=[],m=now.slice(0,7),pm=addMo(m,-1),S=(p,cut)=>{const x={};for(const t of tx)if(spends(t)&&!isBill(t)&&t.d.startsWith(p)&&t.d.slice(8)<=cut)x[t.cat]=(x[t.cat]||0)+mine(t);return x};
   if(K&&K.first>=0)o.push({t:'bad',v:'fore',i:'M12 8v5M12 17h.01M10.3 4 2.8 17.5A2 2 0 0 0 4.500 20.500h15a2 2 0 0 0 1.700-3L13.700 4a2 2 0 0 0-3.400 0z',b:`You may run short ${K.first?'on '+shortDay(K.day(K.first)):'today'}`,s:`By about ${whole(K.gap)}${K.next?', before your '+shortDay(K.next)+' sweldo':''}.`});
+  for(const b of bills.filter(b=>b.k==='ins')){const u=unpaid(b,now)[0];if(u)o.push({t:'bad',v:'plan',i:'M12 3 5 6v5c0 5 3 8 7 10 4-2 7-5 7-10V6zM12 8v4M12 15h.01',b:`${b.n} is overdue`,s:`${peso(b.c)} was due ${shortDay(u.d)}.${b.gr&&plusD(u.d,b.gr)>=now?` Pay by ${shortDay(plusD(u.d,b.gr))} to stay covered.`:''}`})}
   const lim=Object.keys(limits).map(k=>({k,x:E.cats[k]||{now:0,more:0}})).map(q=>({...q,l:q.x.now+(E.sure?q.x.more:0)-limits[q.k]})).filter(q=>q.l>0&&(q.x.now>limits[q.k]||q.l>limits[q.k]*.05)).sort((a,b)=>b.l-a.l).slice(0,2);
   for(const q of lim)o.push(q.x.now>limits[q.k]?{t:'bad',c:q.k,b:`${q.k} is over budget`,s:`${peso(q.x.now-limits[q.k])} over your ${whole(limits[q.k])} for ${inMonth(m)}.`}:{t:'bad',c:q.k,b:`${q.k} may go over budget`,s:`Heading for ${whole(q.x.now+q.x.more)}. Your budget is ${whole(limits[q.k])}.`});
+  if(spl){const M=splitMonth(m),q=M.inn&&M.l.filter(x=>x.p.to==='spend'&&x.used>x.share).sort((a,b)=>b.used-b.share-a.used+a.share)[0];if(q)o.push({t:'bad',v:'plan',i:'M12 3v9l6 6M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18',b:`${q.p.n} is over its ${q.p.pc}%`,s:`${peso(q.used-q.share)} over the ${whole(q.share)} share in your sweldo split.`})}
   const C=S(m,now.slice(8)),Q=S(pm,now.slice(8)),up=Object.keys(C).filter(k=>Q[k]>0&&!lim.some(q=>q.k===k)).map(k=>({k,d:C[k]-Q[k],p:Math.round((C[k]/Q[k]-1)*100)})).filter(x=>x.d>=50000&&x.p>=30).sort((a,b)=>b.d-a.d)[0];
   if(up)o.push({c:up.k,b:`${up.k} is up ${up.p>300?whole(up.d):up.p+'%'}`,s:`${peso(C[up.k])} so far. It was ${peso(Q[up.k])} by this day in ${inMonth(pm)}.`});
   const big=tx.filter(t=>spends(t)&&!isBill(t)&&t.d<=now&&t.d>plusD(now,-7)&&mine(t)>=50000).map(t=>{const l=tx.filter(x=>x!==t&&spends(x)&&!isBill(x)&&x.cat===t.cat&&x.d<=t.d&&x.d>=plusD(t.d,-90));return{t,a:add(l)/l.length,n:l.length}}).filter(x=>x.n>=4&&mine(x.t)>=3*x.a).sort((a,b)=>mine(b.t)-mine(a.t))[0];
@@ -1340,8 +1382,59 @@ function pace(g,now=today()){
   else n=(+g.by.slice(0,4)-now.slice(0,4))*12+(+g.by.slice(5,7)-now.slice(5,7));
   return n?`Save ${peso(Math.ceil(rem/n))} every ${cfg?'sweldo':'month'} to reach it by ${dayName(g.by)}`:`${peso(rem)} to go by ${dayName(g.by)}`;
 }
+/* sweldo split: p is the parts, in percent; cats says which part a category counts under */
+const SPLITS=[[['Needs',50,'spend'],['Wants',30,'spend'],['Savings',20,'save']],[['Needs',60,'spend'],['Wants',20,'spend'],['Savings',20,'save']],[['Living expenses',70,'spend'],['Savings',20,'save'],['Loans and family',10,'spend']]];
+const WANTS=['Food and dining','Shopping','Travel and fun','Other'];
+const partOf=(c,S=spl)=>{const l=S.p.filter(p=>p.to==='spend');return l.find(p=>p.id===S.cats?.[c])||(l[1]&&WANTS.includes(c)?l[1]:l[0])};
+const goalOf=p=>goals.find(g=>g.id===p.to);
+/* whole centavos; what's left over goes to the largest remainders, so the parts always add up */
+function splitUp(c,P=spl.p){
+  const o=P.map((p,i)=>({i,v:Math.floor(c*p.pc/100),r:c*p.pc%100}));let left=c-o.reduce((s,x)=>s+x.v,0);
+  for(const x of [...o].sort((a,b)=>b.r-a.r||a.i-b.i)){if(left<=0)break;x.v++;left--}
+  return o.map(x=>x.v);
+}
+/* the month's sweldo: what you logged, and your usual sweldo for paydays not logged */
+function monthPay(m){
+  const S=tx.filter(t=>t.ty==='i'&&t.cat==='Salary'&&t.d.startsWith(m)),all=tx.filter(t=>t.ty==='i'&&t.cat==='Salary');
+  const rest=cfg?.pay?paydaysIn(m).filter(d=>!all.some(t=>t.d>=plusD(d,-3)&&t.d<=plusD(d,3))).length:0;
+  return{got:S.reduce((s,t)=>s+t.c,0),more:rest*(cfg?.pay||0)};
+}
+function splitMonth(m=today().slice(0,7)){
+  const y=monthPay(m),inn=y.got+y.more,sh=splitUp(inn),taken=new Set(spl.p.map(p=>p.to)),by={};
+  for(const t of tx)if(t.d.startsWith(m)){
+    if(spends(t)){const p=partOf(t.cat);if(p)by[p.id]=(by[p.id]||0)+mine(t)}
+    else if(t.ty==='g'){const p=spl.p.find(p=>p.to===t.goal)||spl.p.find(p=>p.to!=='spend'&&!goalOf(p));if(p)by[p.id]=(by[p.id]||0)+(t.dir==='in'?t.c:-t.c)}
+  }
+  return{...y,inn,l:spl.p.map((p,i)=>({p,share:sh[i],used:by[p.id]||0}))};
+}
+const tone=(i,n)=>`--k:${n<2?100:Math.round(100-72*i/(n-1))}%`;
+/* the latest sweldo that hasn't been split yet */
+function waitSplit(){
+  if(!spl)return null;const t=tx.find(t=>t.ty==='i'&&t.cat==='Salary');
+  return t&&t.d>=spl.s&&t.d<=today()&&t.d>=plusD(today(),-7)&&spl.skip!==t.id&&!tx.some(x=>x.sp===t.id)?t:null;
+}
+function drawSplit(){
+  $('#setSplit').textContent=spl?'Edit split':'Set split';
+  const w=ready&&waitSplit();$('#splitNew').hidden=!w;if(w)$('#splitText').textContent=`Split your ${peso(w.c)} sweldo?`;
+  if(!spl){$('#split').innerHTML='<p class="empty">Give every sweldo a job, like 50% needs, 30% wants and 20% savings. Resibo works out the pesos and shows how you’re doing.</p>';return}
+  const M=splitMonth(),n=spl.p.length;
+  $('#split').innerHTML=`<p class="small mute">${M.inn?`Based on ${peso(M.inn)} sweldo in ${inMonth(today())}${M.more&&M.got?`, with ${peso(M.more)} of it not logged yet`:M.more?', not logged yet':''}.`:'Log your sweldo, or add its amount under Set my sweldo, to see pesos here.'}</p><div class="spb" aria-hidden="true">${spl.p.map((p,i)=>`<i style="flex:${p.pc};${tone(i,n)}"></i>`).join('')}</div>`
+    +M.l.map(({p,share,used},i)=>{const save=p.to!=='spend',g=goalOf(p),u=Math.max(0,used),over=!save&&used>share;
+      const say=!M.inn?'':save?used<0?`${peso(-used)} more taken out than saved`:used>=share?`${peso(used)} saved. Done for ${inMonth(today())}!`:`${peso(used)} saved. ${peso(share-used)} to go`:over?`${peso(used)} spent. ${peso(used-share)} over`:`${peso(used)} spent. ${peso(share-used)} left`;
+      return`<div class="cat"><span class="row"><span style="display:flex;align-items:center;gap:9px;min-width:0"><span class="sw" style="${tone(i,n)}"></span><span style="overflow-wrap:anywhere">${esc(p.n)} <span class="mute" style="font-weight:500">${p.pc}%</span></span></span><span class="num">${M.inn?peso(share):''}</span></span>${M.inn?bar(u,share||1,over?'over':save?'save':''):''}<span class="small ${over?'late':'mute'}" style="display:block">${say}${save?(say?'. ':'')+(g?'Goes to '+esc(g.n):'No savings target picked yet'):''}</span></div>`}).join('');
+}
+const INS=['Life insurance','VUL (life with investment)','HMO or health insurance','Critical illness','Accident insurance','Car insurance','Home or fire insurance','Travel insurance','Pet insurance','Memorial or life plan','Other insurance'], EV={1:'month',3:'3 months',6:'6 months',12:'year'}, isLife=k=>k===INS[0]||k===INS[1];
+function drawIns(){
+  const now=today(),L=bills.filter(b=>b.k==='ins').map(b=>({b,u:unpaid(b,plusD(now,800))})).sort((x,y)=>(x.u[0]?.d||'9').localeCompare(y.u[0]?.d||'9'));
+  if(!L.length){$('#insur').innerHTML='<p class="empty">Add your life insurance, HMO or car insurance. Resibo reminds you before a premium is due and sets the money aside like a bill.</p>';return}
+  const mo=L.filter(x=>x.u.length).reduce((s,x)=>s+x.b.c/x.b.ev,0),pay=(cfg?.pay||0)*({s:2,m:1,w:52/12}[cfg?.k]||0),cov=L.filter(x=>isLife(x.b.kind)).reduce((s,x)=>s+x.b.cov,0);
+  $('#insur').innerHTML=(mo?`<p class="small mute">About ${whole(mo)} a month for all of it${pay?`, or ${(mo/pay*100).toFixed(mo/pay<.1?1:0)}% of your sweldo`:''}.${cov&&pay?` Your life cover is about ${(cov/pay/12).toFixed(1)} times a year of sweldo.`:''}</p>`:'')
+    +L.map(({b,u})=>{const x=u[0],late=x&&x.d<now,n=u.filter(v=>v.d<now).length,end=late&&b.gr?plusD(x.d,b.gr):'';
+      return`<div class="plan"><button class="grow" data-bill="${esc(b.id)}"><span class="row"><b>${esc(b.n)}</b><b class="num">${peso(b.c)}</b></span><span class="small mute" style="display:block">${b.kind===b.n?'':esc(b.kind)+' · '}Every ${EV[b.ev]}${b.ev>1?`, about ${whole(b.c/b.ev)} a month`:''}</span>${b.cov?`<span class="small mute" style="display:block">Covers ${whole(b.cov)}</span>`:''}<span class="small ${late?'late':'mute'}" style="display:block">${!x?'All payments done':late?(n>1?n+' payments overdue, since ':'Overdue since ')+esc(dayName(x.d))+(end?end>=now?`. Pay by ${esc(dayName(end))} to stay covered.`:`. The grace period ended ${esc(dayName(end))}. Ask your insurer if you’re still covered.`:''):'Next due '+esc(dayName(x.d))}</span></button>${x?`<div class="chips"><button class="btn alt" data-pay="${esc(b.id)}">Pay</button></div>`:''}</div>`}).join('');
+}
 function drawTab(){
   const now=today(),m=now.slice(0,7),B=OUT.filter(c=>limits[c]);
+  drawSplit();drawIns();
   $('#budgets').innerHTML=B.length?(()=>{const row=(n,v,x,k)=>`<${k?'button data-bud="'+esc(k)+'"':'div'} class="cat"><span class="row"><span${k?' style="display:flex;align-items:center;gap:10px"':''}>${k?cico(k):''}${esc(n)}</span><span class="num">${peso(v)}</span></span>${bar(v,x,v>x?'over':'')}<span class="small ${v>x?'late':'mute'}">${v>x?peso(v-x)+' over '+peso(x):peso(x-v)+' left of '+peso(x)}</span></${k?'button':'div'}>`;
     return (B.length>1?row('All budgets, '+mname(m),B.reduce((s,c)=>s+spentIn(c,m),0),B.reduce((s,c)=>s+limits[c],0)):'')+B.map(c=>row(c,spentIn(c,m),limits[c],c)).join('')})()
     :'<p class="empty">Set a monthly limit for groceries, food or anything else, and see how much is left.</p>';
@@ -1361,7 +1454,7 @@ function drawPlan(A){
   $('#billSec').hidden=!ready||!(cfg||bills.length);
   const l=bills.map(b=>({b,u:unpaid(b,plusD(now,800))})).filter(x=>x.u.length).sort((x,y)=>x.u[0].d.localeCompare(y.u[0].d));
   $('#bills').innerHTML=l.length?l.map(({b,u})=>{const d=u[0].d,n=u.filter(x=>x.d<now).length;
-    return `<div class="item"><span class="cn ${isRed(d)?'red':''}" aria-hidden="true">${+d.slice(8)}</span><button class="grow" data-bill="${esc(b.id)}"><b>${esc(b.n)}</b><span class="small ${n?'late':'mute'}">${peso(b.c)} · ${n>1?n+' months overdue':n?'Overdue since '+esc(dayName(d)):'Due '+esc(dayName(d))}</span></button>${d<end||n?`<button class="btn alt" data-pay="${esc(b.id)}">Pay</button>`:''}</div>`}).join(''):'<p class="empty">Add rent, Meralco, load and subscriptions. They’re set aside before your daily amount is worked out.</p>';
+    return `<div class="item"><span class="cn ${isRed(d)?'red':''}" aria-hidden="true">${+d.slice(8)}</span><button class="grow" data-bill="${esc(b.id)}"><b>${esc(b.n)}</b><span class="small ${n?'late':'mute'}">${peso(b.c)} · ${n>1?n+(b.k==='ins'?' payments overdue':' months overdue'):n?'Overdue since '+esc(dayName(d)):'Due '+esc(dayName(d))}</span></button>${d<end||n?`<button class="btn alt" data-pay="${esc(b.id)}">Pay</button>`:''}</div>`}).join(''):'<p class="empty">Add rent, Meralco, load and subscriptions. They’re set aside before your daily amount is worked out.</p>';
   const o=owed();$('#owedSec').hidden=!o.length;$('#owedSum').textContent=peso(o.reduce((s,p)=>s+p.sum,0));
   $('#owed').innerHTML=people(o,'owe');
 }
@@ -1444,7 +1537,7 @@ $('#fPay').onsubmit=async e=>{
 };
 
 /* typing an entry in one line, such as "Jollibee 185 GCash" */
-const WORDS={'Food and dining':'jollibee mcdo mcdonalds kfc chowking inasal greenwich starbucks coffee kape lunch dinner breakfast almusal tanghalian hapunan merienda food pagkain ulam milktea foodpanda grabfood restaurant','Groceries':'puregold savemore supermarket landers palengke grocery groceries','Transport and fuel':'grab angkas joyride moveit jeep jeepney tricycle lrt mrt bus gas petron shell caltex parking toll taxi pamasahe','Bills and utilities':'meralco maynilad kuryente tubig electricity water','Load and internet':'load globe smart dito pldt converge wifi internet','Rent and home':'rent upa','Health':'mercury watsons gamot medicine doctor dentist hospital','Shopping':'shopee lazada uniqlo tiktok clothes damit','Education':'tuition school books','Family and padala':'padala allowance','Travel and fun':'netflix spotify cinema movie hotel concert','Government and fees':'sss philhealth pagibig bir passport nbi'};
+const WORDS={'Insurance':'insurance prulife sunlife axa manulife maxicare insular philam aia intellicare medicard hmo vul','Food and dining':'jollibee mcdo mcdonalds kfc chowking inasal greenwich starbucks coffee kape lunch dinner breakfast almusal tanghalian hapunan merienda food pagkain ulam milktea foodpanda grabfood restaurant','Groceries':'puregold savemore supermarket landers palengke grocery groceries','Transport and fuel':'grab angkas joyride moveit jeep jeepney tricycle lrt mrt bus gas petron shell caltex parking toll taxi pamasahe','Bills and utilities':'meralco maynilad kuryente tubig electricity water','Load and internet':'load globe smart dito pldt converge wifi internet','Rent and home':'rent upa','Health':'mercury watsons gamot medicine doctor dentist hospital','Shopping':'shopee lazada uniqlo tiktok clothes damit','Education':'tuition school books','Family and padala':'padala allowance','Travel and fun':'netflix spotify cinema movie hotel concert','Government and fees':'sss philhealth pagibig bir passport nbi'};
 function quick(text){
   let s=' '+text.replace(/\s+/g,' ').trim()+' ';const t={ty:'e',d:today()},low=()=>s.toLowerCase(),cut=re=>{const h=re.test(s);if(h)s=s.replace(re,' ');return h};
   if(cut(/\s(yesterday|kahapon)(?=\s)/i))t.d=plusD(today(),-1);else cut(/\s(today|ngayon)(?=\s)/i);
@@ -1586,6 +1679,7 @@ $('#fTx').onsubmit=async e=>{
     if(old&&old.d.slice(0,7)!==d.slice(0,7))await put('m-'+old.d.slice(0,7),{[t.id]:null});
     if(a)mem('resibo-last',a);
     mon=d.slice(0,7);render();$('#dTx').close();toast(ty==='e'?k?`Logged. Your share is ${peso(k.me)}`:`${peso(c)} logged under ${t.cat}`+left(t):'Saved');
+    if(!old&&waitSplit()?.id===t.id)openShare(t);
   }catch(x){$('#txSave').disabled=false;fail('#txErr',why(x))}
 };
 /* deletes an entry and any payments made on it. Returns why not, if it can't. */
@@ -1607,7 +1701,7 @@ function openView(t){
   const its=K?.lines?.length?K.lines.map(l=>R(l.n||(l.x?'Charge':'Item'),peso(l.c),'its')).join(''):t.px?.length?'<p class="small mute">Item prices</p>'+t.px.map(i=>R(i.n,peso(i.c)+per(i.u),'its')).join(''):'';
   const acts=t.ty==='t'||t.ty==='g'&&t.a!==t.b?R('From',aname(t.a))+R('To',aname(t.b)):t.ty==='u'&&!t.a?'':R({e:'Paid from',p:'Paid from',i:'Received in',r:'Received in',g:'Kept in',u:t.dir==='owe'?'Received in':'Given from'}[t.ty],aname(t.a));
   $('#vwBody').innerHTML=`<div class="top">${icoOf(t)}<h2 id="vwT" style="font-size:22px;overflow-wrap:anywhere">${esc(title(t))}</h2><p class="mute">${esc(at(t.d).toLocaleDateString('en-PH',{weekday:'long',month:'long',day:'numeric',year:'numeric'}))}</p><p class="big num" style="white-space:normal">${pb(t.c)}</p></div><hr>${its?its+'<hr>':''}
-    ${acts}${t.cat?R('Category',t.cat):''}${t.ty==='u'?R('Note',t.m):''}${t.due?R('Pay back by',dayName(t.due)):''}${t.bill?R(b?.k==='loan'?'Loan payment':'Bill',(b?.n||'Removed bill')+', '+mname(t.per)):''}${R('OR or reference',t.or)}${o?R('For',title(o)):''}
+    ${acts}${t.cat?R('Category',t.cat):''}${t.ty==='u'?R('Note',t.m):''}${t.due?R('Pay back by',dayName(t.due)):''}${t.bill?R(b?.k==='loan'?'Loan payment':b?.k==='ins'?'Insurance':'Bill',(b?.n||'Removed bill')+', '+mname(t.per)):''}${R('OR or reference',t.or)}${o?R('For',title(o)):''}
     ${K?'<hr>'+R('Your share',peso(K.me))+K.who.map(p=>{const l=p.c-paidBy(t.id,p.n);return R(p.n,peso(p.c)+(l>0?l<p.c?`, ${peso(l)} unpaid`:', unpaid':', paid'))}).join(''):t.ty==='u'?(x=>x>0?R('Still unpaid',peso(x)):R('Status','Fully paid'))(t.c-repaid(t.id)):''}`;
   $('#vwSplit').hidden=t.ty!=='e';$('#vwSplit span').textContent=K?'Edit split':'Split (KKB)';$('#vwActs').style.gridTemplateColumns=t.ty==='e'?'':'1fr 1fr';
   const l=t.ty==='e'&&t.m?tx.filter(x=>x.ty==='e'&&same(x.m,t.m)&&x.d.startsWith(t.d.slice(0,7))):[];
@@ -2032,7 +2126,7 @@ $('#fSave').onsubmit=async e=>{
   const kept=t?t.dir==='in'?t.b:t.a:g.a,id=t?.id||nid();
   $('#saSave').disabled=true;
   try{
-    await put('m-'+d.slice(0,7),{[id]:{...none(),id,ty:'g',goal:g.id,dir,c,d,a:dir==='in'?x:kept,b:dir==='in'?kept:x,m:g.n}});
+    await put('m-'+d.slice(0,7),{[id]:{...none(),id,ty:'g',goal:g.id,dir,c,d,a:dir==='in'?x:kept,b:dir==='in'?kept:x,m:g.n,sp:t?.sp||''}});
     if(t&&t.d.slice(0,7)!==d.slice(0,7))await put('m-'+t.d.slice(0,7),{[id]:null});
     const now=had+(dir==='in'?c:-c);$('#dSave').close();toast(now>=g.c?`${g.n}: target reached!`:`${g.n}: ${peso(now)} saved`);
   }catch(x){$('#saSave').disabled=false;fail('#saErr',why(x))}
@@ -2069,6 +2163,99 @@ $('#fLoan').onsubmit=async e=>{
   try{await put('plan',{[id]:{id,k:'loan',n,kind:$('#lk').value,c,cat:'Loan payments',tot,s:L?.b.s||today(),...t}});$('#dLoan').close();toast(n+' saved')}catch(x){$('#loSave').disabled=false;fail('#loErr',why(x))}
 };
 $('#loDel').onclick=async()=>{const b=loanEdit.b;try{await put('plan',{[b.id]:null});$('#dLoan').close();toast(b.n+' deleted. Its payments stay in History.',()=>put('plan',{[b.id]:b}))}catch(x){fail('#loErr',why(x))}};
+
+/* insurance: a bill that can come every 1, 3, 6 or 12 months */
+function openIns(b){
+  const u=b&&unpaid(b,'2200-01-01')[0];insEdit=b?{b,next:u?.d||''}:null;$('#inT').textContent=b?'Edit insurance':'Add insurance';
+  $('#ik').innerHTML=opts(INS.map(x=>[x,x]),b?.kind||INS[0]);$('#ie').innerHTML=opts(Object.entries(EV).map(([k,n])=>[k,n[0].toUpperCase()+n.slice(1)]),String(b?.ev||12));
+  $('#in').value=b?.n||'';$('#ic').value=b?plain(b.c):'';$('#idd').value=insEdit?.next||'';$('#iby').value=b?.by||'';$('#icov').value=b?.cov?plain(b.cov):'';$('#igr').value=b?b.gr||'':31;
+  $('#inErr').hidden=true;$('#inSave').disabled=false;$('#inDel').hidden=!b;$('#dIns').showModal();$('#dIns').scrollTop=0;
+}
+$('#addIns').onclick=()=>openIns();
+$('#ik').onchange=()=>{const v=$('#igr').value.trim();if(!insEdit&&(v===''||v==='31'))$('#igr').value=isLife($('#ik').value)?31:''};
+$('#fIns').onsubmit=async e=>{
+  e.preventDefault();
+  const I=insEdit,n=$('#in').value.trim()||$('#ik').value,c=cents($('#ic').value),ev=+$('#ie').value,d=$('#idd').value,by=$('#iby').value,cov=cents($('#icov').value||'0'),gr=+($('#igr').value.trim()||0),id=I?.b.id||nid();
+  if(!(c>0))return fail('#inErr','Enter the premium, like 2500.');
+  const over=I&&!I.next&&!d;if(!over&&!isDate(d))return fail('#inErr','Pick when the next payment is due.');
+  if(by&&!isDate(by))return fail('#inErr','Pick the date of the last payment, or leave it empty.');
+  if(by&&!over&&by<d)return fail('#inErr','The last payment can’t be before the next one.');
+  if(!(cov>=0))return fail('#inErr','Enter the coverage as a number, like 1000000, or leave it empty.');
+  if(!Number.isInteger(gr)||gr<0||gr>365)return fail('#inErr','Enter the grace period in days, from 0 to 365.');
+  const keep=I&&(over||d===I.next),f=over?I.b.f:keep&&ev===I.b.ev?I.b.f:d.slice(0,7),day=keep?I.b.day:+d.slice(8);
+  if(!over&&tx.some(t=>t.bill===id&&t.per===d.slice(0,7)))return fail('#inErr',`${mname(d.slice(0,7))} is already marked as paid. Pick the next due date after that.`);
+  $('#inSave').disabled=true;
+  try{await put('plan',{[id]:{id,k:'ins',n,kind:$('#ik').value,c,cat:'Insurance',ev,f,day,by,cov,gr,s:I?.b.s||today()}});$('#dIns').close();toast(n+' saved')}catch(x){$('#inSave').disabled=false;fail('#inErr',why(x))}
+};
+$('#inDel').onclick=async()=>{const b=insEdit.b;try{await put('plan',{[b.id]:null});$('#dIns').close();toast(b.n+' deleted. Its payments stay in History.',()=>put('plan',{[b.id]:b}))}catch(x){fail('#inErr',why(x))}};
+
+/* sweldo split: setting it up */
+const fromPreset=i=>{const g=goals[0]?.id||'save',p=SPLITS[i].map(([n,pc,to],j)=>({id:'p'+j+nid(),n,pc:String(pc),to:to==='save'?g:to}));return{p,cats:i===2?{'Loan payments':p[2].id,'Family and padala':p[2].id}:{}}};
+const toOpts=v=>opts([['spend','For spending'],...goals.map(g=>[g.id,'Savings target: '+g.n]),['save','Savings, no target yet']],v);
+function openSplit(){
+  sf=spl?{p:spl.p.map(p=>({...p,pc:String(p.pc),to:p.to==='spend'||goalOf(p)?p.to:'save'})),cats:{...spl.cats}}:fromPreset(0);
+  $('#spErr').hidden=true;$('#spSave').disabled=false;$('#spOff').hidden=!spl;$('#spMore').open=false;drawSf();$('#dSplit').showModal();$('#dSplit').scrollTop=0;
+}
+function drawSf(){
+  $('#spList').innerHTML=sf.p.map((p,i)=>`<div class="spr" data-i="${i}"><input data-f="n" maxlength="30" aria-label="Name of part ${i+1}" placeholder="Name" autocomplete="off" value="${esc(p.n)}"><span class="pc"><input data-f="pc" inputmode="numeric" aria-label="Percent for part ${i+1}" autocomplete="off" value="${esc(p.pc)}"><span aria-hidden="true">%</span></span><button type="button" class="x" data-rm="${i}" aria-label="Remove ${esc(p.n||'part '+(i+1))}"${sf.p.length<2?' disabled':''}><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button><select data-f="to" aria-label="What part ${i+1} is for">${toOpts(p.to)}</select></div>`).join('');
+  $('#spAdd').hidden=sf.p.length>7;sumSf();
+}
+const pcOf=p=>/^\d{1,3}$/.test(p.pc.trim())?+p.pc:NaN;
+function sumSf(){
+  const n=sf.p.reduce((s,p)=>s+(pcOf(p)||0),0),pay=cfg?.pay||0,l=sf.p.filter(p=>p.to==='spend');
+  $('#spSum').textContent=n+'%';$('#spSum').className='num '+(n===100?'ok':'late');
+  $('#spHint').textContent=n<100?`${100-n}% left to give a job.`:n>100?`Take away ${n-100}% so it adds up to 100%.`:pay&&sf.p.every(p=>pcOf(p)>0)?`From each ${peso(pay)} sweldo: ${splitUp(pay,sf.p.map(p=>({pc:pcOf(p)}))).map((c,i)=>(sf.p[i].n.trim()||'Part '+(i+1))+' '+peso(c)).join(', ')}.`:'';
+  $$('#spSeg button').forEach((b,i)=>b.setAttribute('aria-pressed',SPLITS[i].length===sf.p.length&&SPLITS[i].every(([a,c],j)=>sf.p[j].n===a&&pcOf(sf.p[j])===c)));
+  $('#spMore').hidden=l.length<2;
+  $('#spCats').innerHTML=l.length<2?'':OUT.map((c,i)=>`<label class="bl"><span>${esc(c)}</span><select data-c="${i}">${opts(l.map(p=>[p.id,p.n.trim()||'Part '+(sf.p.indexOf(p)+1)]),partOf(c,sf)?.id)}</select></label>`).join('');
+}
+$('#setSplit').onclick=openSplit;
+$('#spSeg').onclick=e=>{const b=e.target.closest('button');if(b){sf=fromPreset(+b.dataset.ps);drawSf()}};
+$('#spAdd').onclick=()=>{const left=100-sf.p.reduce((s,p)=>s+(pcOf(p)||0),0);sf.p.push({id:'p'+nid(),n:'',pc:left>0?String(left):'',to:'spend'});drawSf();$('#spList .spr:last-child input').focus()};
+$('#spList').oninput=e=>{const i=e.target.closest('.spr')?.dataset.i,f=e.target.dataset.f;if(i!==undefined&&f){sf.p[i][f]=e.target.value;sumSf()}};
+$('#spList').onclick=e=>{const b=e.target.closest('[data-rm]');if(b){sf.p.splice(+b.dataset.rm,1);drawSf()}};
+$('#spCats').onchange=e=>{const c=OUT[e.target.dataset.c];if(c)sf.cats[c]=e.target.value};
+$('#fSplit').onsubmit=async e=>{
+  e.preventDefault();const P=sf.p.map(p=>({id:p.id,n:p.n.trim(),pc:pcOf(p),to:p.to})),sum=P.reduce((s,p)=>s+p.pc,0),two=goals.find(g=>P.filter(p=>p.to===g.id).length>1);
+  if(P.some(p=>!p.n))return fail('#spErr','Give every part a name.');
+  if(P.some((p,i)=>P.findIndex(x=>same(x.n,p.n))!==i))return fail('#spErr','Two parts have the same name. Change one of them.');
+  if(P.some(p=>!(p.pc>0)))return fail('#spErr','Enter a whole percent above zero for every part, like 20.');
+  if(sum!==100)return fail('#spErr',`This adds up to ${sum}%. It needs to be 100%.`);
+  if(two)return fail('#spErr',`Two parts go to ${two.n}. Pick a different savings target for one, or join them.`);
+  if(P.filter(p=>p.to==='save').length>1)return fail('#spErr','Only one part can be savings with no target. Pick a savings target for the others.');
+  const ids=new Set(P.filter(p=>p.to==='spend').map(p=>p.id)),cats=Object.fromEntries(Object.entries(sf.cats).filter(x=>ids.has(x[1])));
+  $('#spSave').disabled=true;
+  try{await put('plan',{split:{id:'split',k:'split',p:P,cats,s:spl?.s||today(),skip:spl?.skip||''}});$('#dSplit').close();toast('Sweldo split saved')}catch(x){$('#spSave').disabled=false;fail('#spErr',why(x))}
+};
+$('#spOff').onclick=async()=>{const s=spl;try{await put('plan',{split:null});$('#dSplit').close();toast('Sweldo split is off',()=>put('plan',{split:s}))}catch(x){fail('#spErr',why(x))}};
+
+/* sweldo split: one sweldo that came in */
+function openShare(t){
+  const v=splitUp(t.c),from=t.a?aname(t.a):'your sweldo';shr={t,l:spl.p.map((p,i)=>({p,g:goalOf(p),c:v[i]}))};
+  $('#shSub').textContent=`${peso(t.c)} received ${dayName(t.d)}`;
+  $('#shList').innerHTML=shr.l.map(({p,g,c},i)=>`<div class="shr"><div class="row"><b>${esc(p.n)} <span class="mute" style="font-weight:500">${p.pc}%</span></b>${g?`<input data-s="${i}" inputmode="decimal" autocomplete="off" aria-label="Amount for ${esc(p.n)}" value="${plain(c)}">`:`<b class="num">${peso(c)}</b>`}</div><span class="small mute">${g?g.a===t.a?`Stays in ${esc(from)}, marked as saved for ${esc(g.n)}`:`From ${esc(from)} to ${esc(g.n)}${g.a?' in '+esc(aname(g.a)):''}`:p.to==='spend'?'Stays where it is, for spending':'Pick a savings target in Plan to track this'}</span></div>`).join('');
+  const mv=shr.l.some(x=>x.g&&x.g.a!==t.a);$('#shHint').textContent=mv?'Resibo only records this. Make the real transfer in your bank app.':'';
+  $('#shErr').hidden=true;$('#shNo').hidden=!shr.l.some(x=>x.g);$('#shGo').disabled=false;sumShare();$('#dShare').showModal();$('#dShare').scrollTop=0;
+}
+const shareIn=()=>$$('#shList input').map(i=>({...shr.l[i.dataset.s],c:i.value.trim()?cents(i.value):0}));
+function sumShare(){const l=shareIn(),s=l.reduce((s,x)=>s+(x.c>0?x.c:0),0);$('#shGo').textContent=s?`Save ${peso(s)}`:'Done'}
+$('#shList').oninput=sumShare;
+const skipSplit=id=>put('plan',{split:{...spl,skip:id}});
+$('#fShare').onsubmit=async e=>{
+  e.preventDefault();const{t}=shr,l=shareIn(),bad=l.find(x=>!(x.c>=0)),mv=l.filter(x=>x.g.a!==t.a).reduce((s,x)=>s+x.c,0),a=acct(t.a),sum=l.reduce((s,x)=>s+x.c,0);
+  if(bad)return fail('#shErr',`Enter the amount for ${bad.p.n} as a number, like 3000.`);
+  if(sum>t.c)return fail('#shErr',`That’s more than the ${peso(t.c)} you received.`);
+  if(a&&mv>bal(a))return fail('#shErr',`${a.n} only has ${peso(bal(a))} in Resibo. Lower the amounts, or update the balance if it’s out of date.`);
+  $('#shGo').disabled=true;
+  try{
+    const out={},u=Date.now();for(const[i,x]of l.entries())if(x.c){const id=nid()+i;out[id]={...none(),id,ty:'g',goal:x.g.id,dir:'in',c:x.c,d:t.d,a:t.a,b:x.g.a,m:x.g.n,sp:t.id,u:u+i}}
+    const k='m-'+t.d.slice(0,7);if(sum)await put(k,out);else await skipSplit(t.id);
+    $('#dShare').close();if(sum)toast(`${peso(sum)} put in savings`,()=>put(k,Object.fromEntries(Object.keys(out).map(i=>[i,null]))));
+  }catch(x){$('#shGo').disabled=false;fail('#shErr',why(x))}
+};
+$('#shNo').onclick=async()=>{try{await skipSplit(shr.t.id);$('#dShare').close()}catch(x){fail('#shErr',why(x))}};
+$('#splitSee').onclick=()=>{const t=waitSplit();if(t)openShare(t)};
+$('#splitNo').onclick=()=>{const t=waitSplit();if(t)skipSplit(t.id).catch(x=>toast(why(x)))};
 
 /* utang */
 function debtKind(){
@@ -2160,7 +2347,7 @@ document.addEventListener('click',e=>{
   if($('#dDay').open&&g('#dyBody [data-pay],#dyBody [data-iowe],#dyBody [data-tx]'))$('#dDay').close();
   if(b=g('[data-day]'))openDay(b.dataset.day);
   else if(g('[data-look]')){drawLook();$('#dLook').showModal()}
-  else if(b=g('[data-hv]')){view(b.dataset.hv);scrollTo(0,0)}
+  else if(b=g('[data-hv]')){if(b.dataset.hv==='plan')go('plan');else{view(b.dataset.hv);scrollTo(0,0)}}
   else if(b=g('[data-tab]'))go(b.dataset.tab);
   else if(g('[data-add]'))openTx();
   else if(b=g('[data-bud]')){mon=today().slice(0,7);$('#q').value='';$('#fcat').value=b.dataset.bud;hk='';render();go('history')}
@@ -2172,7 +2359,7 @@ document.addEventListener('click',e=>{
   else if(b=g('[data-split]')){const t=tx.find(t=>t.id===b.dataset.split);if(t)splitTx(t)}
   else if(b=g('[data-del]')){const t=tx.find(t=>t.id===b.dataset.del);if(t)removeTx(t).then(m=>m&&toast(m))}
   else if(b=g('[data-hk]')){hk=b.dataset.hk;shown=200;drawList()}
-  else if(b=g('[data-bill]')){const x=bills.find(x=>x.id===b.dataset.bill);x.k==='loan'?openLoan(x):openBill(x)}
+  else if(b=g('[data-bill]')){const x=bills.find(x=>x.id===b.dataset.bill);x.k==='loan'?openLoan(x):x.k==='ins'?openIns(x):openBill(x)}
   else if(b=g('[data-pay]'))openPay(bills.find(x=>x.id===b.dataset.pay));
   else if(b=g('[data-owe]')){const p=owed().find(p=>p.n===b.dataset.owe);if(p)openPaid(p)}
   else if(b=g('[data-ac]')){const a=acct(b.dataset.ac);if(a)openAccount(a)}
@@ -2212,8 +2399,10 @@ function goodItem(doc,k,v){
   if(k==='notify')return doc==='plan'&&v.k==='notify'&&Array.isArray(v.days)&&v.days.every(d=>isInt(d,0,30))&&typeof v.pay==='boolean'&&typeof v.short==='boolean';
   if(k==='setup')return doc==='plan'&&v.k==='setup'&&Array.isArray(v.skip)&&v.skip.every(x=>isStr(x,10))&&typeof v.hide==='boolean';
   if(v.k==='goal')return doc==='plan'&&isStr(v.n)&&isInt(v.c,1)&&isInt(v.o,0)&&isStr(v.a,40)&&(v.by===''||isDay(v.by));
+  if(k==='split')return doc==='plan'&&v.k==='split'&&isDay(v.s)&&isStr(v.skip??'',40)&&Array.isArray(v.p)&&v.p.length>0&&v.p.length<=8&&v.p.every(p=>p&&isStr(p.id,40)&&isStr(p.n,30)&&p.n!==''&&isInt(p.pc,1,100)&&isStr(p.to,40))&&v.p.reduce((s,p)=>s+p.pc,0)===100&&!!v.cats&&typeof v.cats==='object'&&Object.entries(v.cats).every(([c,x])=>catName(c)&&isStr(x,40));
+  if(v.k==='ins'&&!(/^\d{4}-\d\d$/.test(v.f)&&[1,3,6,12].includes(v.ev)&&isInt(v.cov,0)&&isInt(v.gr,0,365)&&isStr(v.kind,60)&&(v.by===''||isDay(v.by))))return false;
   if(v.k==='loan'&&!(/^\d{4}-\d\d$/.test(v.f)&&isInt(v.left,0,2000)&&isInt(v.tot,0,600)&&isStr(v.kind,60)))return false;
-  if(doc==='plan')return(!v.k||v.k==='loan')&&isStr(v.n)&&isInt(v.c,1)&&isInt(v.day,1,31)&&(OUT.includes(v.cat)||catName(v.cat))&&isDay(v.s);
+  if(doc==='plan')return(!v.k||v.k==='loan'||v.k==='ins')&&isStr(v.n)&&isInt(v.c,1)&&isInt(v.day,1,31)&&(OUT.includes(v.cat)||catName(v.cat))&&isDay(v.s);
   const line=l=>l&&isStr(l.n)&&isInt(l.c)&&Array.isArray(l.w)&&l.w.every(w=>isStr(w,40));
   return['e','i','t','r','u','p','g'].includes(v.ty)&&isInt(v.c,1)&&isDay(v.d)&&v.d.startsWith(doc.slice(2))&&Number.isFinite(v.u)&&[v.a,v.b,v.cat,v.m,v.or].every(x=>isStr(x))
     &&(!'rp'.includes(v.ty)||isStr(v.ref,40)&&isStr(v.who,40))&&(v.ty!=='u'||isStr(v.who,40)&&['lent','owe'].includes(v.dir)&&(blank(v.due)||isDay(v.due)))&&(v.ty!=='g'||isStr(v.goal,40)&&['in','out'].includes(v.dir))
