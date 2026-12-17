@@ -57,7 +57,10 @@ function book(docs) {
     if (cfg?.day) return cfg.day;
     const l = tx.filter((t) => spends(t) && !t.bill && t.d < now && t.d >= plusD(now, -30)); if (!l.length) return 0;
     const n = gapD(l.reduce((m, t) => t.d < m ? t.d : m, now), now);
-    return n < 7 ? 0 : Math.round(l.reduce((s, t) => s + mine(t), 0) / n);
+    /* a single big purchase that isn't a repeat doesn't count as a habit, same as in the app */
+    const all = l.reduce((s, t) => s + mine(t), 0), steady = ["Rent and home", "Bills and utilities", "Loan payments", "Education"];
+    const odd = l.length < 10 ? [] : l.filter((t) => mine(t) > all / 4 && !steady.includes(t.cat) && !tx.some((x) => x !== t && spends(x) && x.cat === t.cat && x.d < now && x.d >= plusD(now, -75) && mine(x) >= mine(t) / 2));
+    return n < 7 ? 0 : Math.round((all - odd.reduce((s, t) => s + mine(t), 0)) / n);
   }
   /* the first of the next 60 days when money runs out, and how deep it gets before the next sweldo */
   function forecast(now) {

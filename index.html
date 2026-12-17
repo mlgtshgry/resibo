@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Resibo money tracker</title>
-<meta name="claude:search" content="A personal finance app for the Philippines, made for a phone. A person adds banks, e-wallets and cash, then photographs an official receipt (OR) to log it under a category. It looks like a native phone app, with white cards on a soft gradient and a floating tab bar. A gradient card on Home shows how much is safe to spend each day until the next sweldo (payday) after bills, and a month calendar marks daily spending, due dates and paydays. A forecast called Kaya ba shows whether money will last the next 60 days against bills and loans. A settings sheet changes the accent color and light or dark mode. People can add their own categories with an icon and color. Restaurant receipts can be split KKB, with a list of who still owes. A Plan tab holds category budgets, savings targets, housing, car and other loans, utang both ways, and grocery prices remembered from receipts. A line graph compares spending with last month, each account has its own page with a balance graph, a saved entry opens as a paper receipt, and a monthly recap (buod ng buwan) sums up what came in and out. New entries use a number keypad and category icons. History is searchable. Also called a budget app, expense tracker, receipt scanner or bill splitter.">
+<meta name="claude:search" content="A personal finance app for the Philippines, made for a phone. A person adds banks, e-wallets and cash, then photographs an official receipt (OR) to log it under a category. It looks like a native phone app, with white cards on a soft gradient and a floating tab bar. A gradient card on Home shows how much is safe to spend each day until the next sweldo (payday) after bills, and a month calendar marks daily spending, due dates and paydays. Home has three views. Overview shows where the month is heading and a few heads-ups, Stats shows spending by category, money in and out, weekdays, top stores and balance, and Forecast predicts the month end, each category, next month, savings dates and whether money will last the next 60 days (Kaya ba). A settings sheet changes the accent color and light or dark mode. People can add their own categories with an icon and color. Restaurant receipts can be split KKB, with a list of who still owes. A Plan tab holds category budgets, savings targets, housing, car and other loans, utang both ways, and grocery prices remembered from receipts. A line graph compares spending with last month, each account has its own page with a balance graph, a saved entry opens as a paper receipt, and a monthly recap (buod ng buwan) sums up what came in and out. New entries use a number keypad and category icons. History is searchable. Also called a budget app, expense tracker, receipt scanner or bill splitter.">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta name="apple-mobile-web-app-title" content="Resibo">
 <meta name="theme-color" content="#f3f2fc">
@@ -189,6 +189,18 @@ select{background-image:linear-gradient(45deg,transparent 50%,var(--mute) 50%),l
 .bh{background:var(--grad);color:var(--onac);padding:26px 20px 24px;margin:-26px -20px 0}.bh .x{background:none}.bh h2{font-size:clamp(38px,12vw,52px);line-height:1.1;font-weight:500;letter-spacing:-.04em;margin-top:10px}.bh p{font-size:18px;font-weight:600;margin-top:6px}.bh :focus-visible{outline-color:currentColor}
 .bb{margin-top:13px}.bb i{display:block;height:20px;border-radius:10px;margin-top:5px;background:var(--hatch),var(--mute);min-width:6px}.bb .k{background:var(--hatch),var(--grad)}.so h2{margin-top:24px}.so .tile{background:var(--soft);color:var(--act);font-size:19px;font-weight:600}.so .tile.cic{color:#fff}.so .item b,.so .item .small{white-space:normal}
 @media(max-height:700px){#keys button{height:42px}.ah,.ah #amt{font-size:42px;min-height:46px}}
+.hv{position:sticky;top:env(safe-area-inset-top,0px);z-index:4;margin-top:6px;padding-block:6px;pointer-events:none}.hv .seg{pointer-events:auto}.hv .seg{margin:0;background:var(--bg);box-shadow:var(--lift),0 0 0 1px var(--line)}.hv .seg button[aria-pressed=true]{background:var(--grad);color:var(--onac);box-shadow:none}
+.stk{display:flex;gap:2px;height:16px;margin-top:14px}.stk i{display:block;min-width:4px;border-radius:4px}.stk i:first-child{border-radius:8px 4px 4px 8px}.stk i:last-child{border-radius:4px 8px 8px 4px}.c1{background:var(--act)}.c2{background:color-mix(in srgb,var(--act) 55%,var(--bg))}.c3{background:repeating-linear-gradient(115deg,color-mix(in srgb,var(--act) 34%,var(--bg)) 0 4px,color-mix(in srgb,var(--act) 16%,var(--bg)) 4px 8px)}
+.lg2{margin-top:12px}.lg2 .row{padding:5px 0;font-size:15px}.lg2 .row>span:first-child,#flows .row>span:first-child,.leg{display:flex;align-items:center;gap:9px}.lg2 i,.leg i,#flows .row i{width:12px;height:12px;border-radius:4px;flex:none}.leg{font-size:14px;font-weight:600;color:var(--mute);flex-wrap:wrap;gap:6px 9px;margin-top:12px}.leg i+span{margin-right:8px}
+.st4{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;width:calc(100% - 32px);max-width:728px;margin:14px auto 0}.st4 button{background:var(--bg);border-radius:24px;box-shadow:var(--lift);padding:15px 15px 14px;text-align:left;display:flex;flex-direction:column;gap:8px;container-type:inline-size}.st4 span{font-size:14px;font-weight:600;line-height:1.3}.st4 b{display:block;font-size:clamp(18px,17cqi,27px);font-weight:500;letter-spacing:-.04em;line-height:1.15}.st4 small{display:block;font-size:13px;line-height:1.35;color:var(--mute);margin-top:3px}.st4 small.late{color:var(--bad)}.st4 small.ok{color:var(--good)}
+@media(min-width:620px){.st4{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cols{display:flex;align-items:flex-end;gap:4px;margin-top:16px}.cols>*{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;padding:8px 0 6px;min-height:0;border-radius:14px;font-size:13px;font-weight:600;color:var(--mute);text-align:center}.cols button[aria-pressed=true]{background:var(--soft);color:var(--ink)}.cols .pr{display:flex;align-items:flex-end;justify-content:center;gap:3px;height:130px;width:100%}.cols .pr i{display:flex;flex-direction:column;justify-content:flex-end;width:38%;max-width:22px;border-radius:6px 6px 0 0;overflow:hidden;gap:2px}.cols .pr i u{display:block;flex:none}.cols small{font-size:12px;font-weight:600;letter-spacing:-.03em;white-space:nowrap}.co{background:color-mix(in srgb,var(--mute) 62%,var(--bg))}.cq{background:repeating-linear-gradient(115deg,color-mix(in srgb,var(--mute) 40%,var(--bg)) 0 4px,color-mix(in srgb,var(--mute) 18%,var(--bg)) 4px 8px)}
+.cols.wk .pr{height:96px}.cols.wk .pr i{width:64%;max-width:34px}.cols .top{color:var(--ink)}.cols .c4{background:color-mix(in srgb,var(--act) 38%,var(--bg))}
+.dn{display:flex;align-items:center;gap:18px;margin:4px 0 14px}.dn svg{width:128px;height:128px;flex:none}.dn text{fill:var(--ink);stroke:none;font-weight:600}.dn .lg2{flex:1;margin:0}.dn .lg2 .row{font-size:14px;padding:4px 0}.dn .lg2 .row>span:first-child{overflow-wrap:anywhere;line-height:1.25}
+@media(max-width:350px){.dn{flex-direction:column;align-items:stretch}.dn svg{align-self:center}}
+#bGraph{margin:12px 0 0;touch-action:pan-y;cursor:crosshair;max-width:560px}#bGraph svg{display:block;width:100%;height:auto;overflow:visible}#bGraph text{fill:var(--mute);stroke:none;font-size:13px;font-weight:600}#bRead{min-height:24px;font-weight:600}
+.hd .tile{background:var(--soft);color:var(--act)}.hd .bad .tile{color:var(--bad)}.hd .yes .tile{color:var(--good)}.hd .tile.cic{color:#fff!important}.hd .item b,.hd .item .small{white-space:normal}
+.fc .cat{border-bottom:1px solid var(--line);padding:13px 0}.fc .cat:last-child{border:0}.fc .bar{position:relative;display:flex;gap:2px}.fc .bar i{background:var(--act);flex:none}.fc .bar i+i{background:repeating-linear-gradient(115deg,color-mix(in srgb,var(--act) 40%,var(--bg)) 0 4px,color-mix(in srgb,var(--act) 20%,var(--bg)) 4px 8px)}.fc .over .bar i{background:var(--bad)}.fc .over .bar i+i{background:repeating-linear-gradient(115deg,color-mix(in srgb,var(--bad) 45%,var(--bg)) 0 4px,color-mix(in srgb,var(--bad) 22%,var(--bg)) 4px 8px)}
 #toast{position:fixed;left:50%;translate:-50% 0;bottom:calc(98px + env(safe-area-inset-bottom,0px));background:var(--ink);color:var(--bg);border-radius:26px;padding:4px 10px 4px 20px;display:flex;align-items:center;gap:8px;font-weight:600;z-index:9;width:max-content;max-width:calc(100vw - 32px);min-height:48px}
 #toast button{text-decoration:underline;padding:0 10px;font-weight:600}
 </style>
@@ -246,6 +258,10 @@ const Look=(()=>{
 <main id="v-home">
   <div class="sun"><div class="in">
     <div class="row"><p class="brand">Resibo</p><button class="x" data-look aria-label="Color settings"><svg viewBox="0 0 24 24"><path d="M4 7h10M18 7h2M4 17h2M10 17h10"/><circle cx="16" cy="7" r="2"/><circle cx="8" cy="17" r="2"/></svg></button></div>
+  </div></div>
+  <div class="hv" id="hvBar" hidden><div class="in"><div class="seg" role="group" aria-label="Dashboard"><button data-hv="over" aria-pressed="true">Overview</button><button data-hv="stats" aria-pressed="false">Stats</button><button data-hv="fore" aria-pressed="false">Forecast</button></div></div></div>
+  <div id="h-over">
+  <div><div class="in">
     <div class="hero"><p id="totalLabel">Total balance</p>
     <h1><button id="total" disabled>₱0.00</button></h1>
     <p id="sub" hidden></p>
@@ -260,17 +276,35 @@ const Look=(()=>{
   <div class="in"><p class="warn" id="status" role="status">Loading your saved data…</p>
     <div class="warn" id="payday" hidden><b id="payText"></b><div class="chips"><button class="btn" id="logPay">Log sweldo</button><button class="btn alt" id="payGot">Already in my balance</button></div></div></div>
   <div class="in"><div class="warn" id="buodNew" hidden><b id="buodText"></b><div class="chips"><button class="btn" id="buodSee">See it</button><button class="btn alt" id="buodNo">Not now</button></div></div></div>
-  <section class="in" id="kSec" hidden><div class="row"><h2>Kaya ba?</h2><span style="font-weight:600">Next 60 days</span></div><div id="kTop"></div><div id="kGraph"></div><p id="kRead" aria-hidden="true"></p><p class="small mute" id="kNote"></p><div class="acts"><button class="btn" id="kPay" hidden>Add my sweldo</button><button class="btn alt" id="kAll">See every date</button></div></section>
   <section class="in stp" id="setSec" hidden><div class="row"><h2>Set up Resibo</h2><b id="setN" class="num"></b></div><div id="setBar" style="margin-top:10px"></div><div id="setList"></div><button class="btn alt" id="setHide" style="margin-top:14px">Hide this list</button></section>
+  <section class="in" id="mSec" hidden><div class="row"><h2 id="mT"></h2><button class="btn alt" data-hv="fore" style="flex:none">See why</button></div><div id="mTop"></div></section>
+  <div class="st4" id="tiles" hidden></div>
+  <section class="in hd" id="hSec" hidden><h2>Heads up</h2><div id="heads"></div></section>
   <section class="in" id="calSec" hidden><div class="row"><h2 class="mlabel"></h2><div class="month"><button data-mo="-1" aria-label="Previous month"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><button data-mo="1" aria-label="Next month"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div><div class="cal" id="cal"></div></section>
   <section class="in" id="billSec" hidden><div class="row"><h2>Coming up</h2><button class="btn alt" id="addBill">Add bill</button></div><div id="bills"></div></section>
   <section class="in" id="owedSec" hidden><div class="row"><h2>Owed to you</h2><b class="num" id="owedSum"></b></div><div id="owed"></div></section>
+  <section class="in"><h2>Latest</h2><div id="latest"></div></section>
+  </div>
+
+  <div id="h-stats" hidden>
   <section class="in">
-    <div class="row"><h2>Spending</h2><span class="mlabel" style="font-weight:600"></span></div>
-    <div id="gTop"></div><div id="graph" hidden></div><div id="cats"></div>
+    <div class="row"><h2>Spending</h2><div class="month"><button data-mo="-1" aria-label="Previous month"><svg viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></svg></button><span class="mlabel"></span><button data-mo="1" aria-label="Next month"><svg viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></svg></button></div></div>
+    <div id="gTop"></div><div id="graph" hidden></div><div id="donut"></div><div id="cats"></div>
     <button class="btn alt" id="buodGo" style="margin-top:16px" hidden></button>
   </section>
-  <section class="in"><h2>Latest</h2><div id="latest"></div></section>
+  <section class="in" id="fSec"><h2>Money in and out</h2><div id="flows"></div></section>
+  <section class="in" id="wSec"><h2>Your week</h2><div id="week"></div></section>
+  <section class="in" id="sSec"><div class="row"><h2>Top stores</h2><span class="mlabel" style="font-weight:600"></span></div><div id="stores"></div></section>
+  <section class="in" id="bSec"><h2>Total balance</h2><div id="bTop"></div><div id="bGraph"></div><p id="bRead" aria-hidden="true"></p></section>
+  </div>
+
+  <div id="h-fore" hidden>
+  <section class="in" id="kSec" hidden><div class="row"><h2>Kaya ba?</h2><span style="font-weight:600">Next 60 days</span></div><div id="kTop"></div><div id="kGraph"></div><p id="kRead" aria-hidden="true"></p><p class="small mute" id="kNote"></p><div class="acts"><button class="btn" id="kPay" hidden>Add my sweldo</button><button class="btn alt" id="kAll">See every date</button></div></section>
+  <section class="in fc" id="pSec"><h2 id="pT"></h2><div id="pTop"></div><div id="pCats"></div></section>
+  <section class="in" id="nSec" hidden><h2 id="nT"></h2><div id="nTop"></div></section>
+  <section class="in" id="gSec" hidden><h2>Goals and loans</h2><div id="gList"></div></section>
+  <section class="in"><h2>How this is worked out</h2><p class="small mute" id="pHow" style="margin-top:8px;max-width:60ch"></p></section>
+  </div>
 </main>
 
 <main id="v-history" hidden>
@@ -645,12 +679,27 @@ function allowance(now=today()){
   return{next,days,use,money,back,spent,due,owe,held,debts,pool,daily,left:daily-spent};
 }
 
-/* what you usually spend in a day, bills left out: your own number, or your average once there's a week of entries */
+/* what you usually spend in a day over the last 30 days, bills left out. A single big purchase that isn't
+   a repeat (a phone, a ref) is left out too, so it isn't expected again every month. */
+const STEADY=['Rent and home','Bills and utilities','Loan payments','Education'];
+function habit(now=today()){
+  const l=tx.filter(t=>spends(t)&&!t.bill&&t.d<now&&t.d>=plusD(now,-30));if(!l.length)return{n:0,c:0,by:{},odd:[],sd:0};
+  const n=Math.round((at(now)-at(l.reduce((m,t)=>t.d<m?t.d:m,now)))/864e5),all=l.reduce((s,t)=>s+mine(t),0);
+  const odd=l.length<10?[]:l.filter(t=>mine(t)>all/4&&!STEADY.includes(t.cat)&&!tx.some(x=>x!==t&&spends(x)&&x.cat===t.cat&&x.d<now&&x.d>=plusD(now,-75)&&mine(x)>=mine(t)/2));
+  const by={},day={};let c=0;for(const t of l)if(!odd.includes(t)){c+=mine(t);by[t.cat]=(by[t.cat]||0)+mine(t);day[t.d]=(day[t.d]||0)+mine(t)}
+  const avg=c/n,sd=Math.sqrt((Object.values(day).reduce((s,v)=>s+(v-avg)**2,0)+(n-Object.keys(day).length)*avg**2)/Math.max(1,n-1));
+  return{n,c,by,odd,sd};
+}
+/* your own number, or your average once there's a week of entries */
 function everyday(now=today()){
   if(cfg?.day)return{c:cfg.day,own:true};
-  const l=tx.filter(t=>spends(t)&&!t.bill&&t.d<now&&t.d>=plusD(now,-30));if(!l.length)return{c:0};
-  const n=Math.round((at(now)-at(l.reduce((m,t)=>t.d<m?t.d:m,now)))/864e5);
-  return n<7?{c:0}:{c:Math.round(l.reduce((s,t)=>s+mine(t),0)/n)};
+  const H=habit(now);return{c:H.n<7?0:Math.round(H.c/H.n),...(H.odd.length?{odd:H.odd}:{})};
+}
+/* sweldo still to come. One already logged up to 3 days early, or marked as already in the balance, isn't counted twice */
+function sweldos(from,to){
+  const out=[];if(cfg?.pay)for(let m=from.slice(0,7);m<=to.slice(0,7);m=addMo(m,1))for(const d of paydaysIn(m))
+    if(d>=from&&d<=to&&cfg.got!==d&&!tx.some(t=>t.ty==='i'&&t.cat==='Salary'&&t.d>=plusD(d,-3)&&t.d<=d))out.push(d);
+  return out;
 }
 /* Kaya ba: the money you can use, day by day, with sweldo coming in and bills, loans and utang going out */
 const KD=60;
@@ -660,9 +709,7 @@ function forecast(now=today()){
   const add=(d,n,c,k)=>ev.push({d:d<now?now:d,was:d,n,c,k});
   for(const b of bills)for(const u of unpaid(b,stop))add(u.d,b.n,-b.c,b.k==='loan'?'loan':'bill');
   for(const t of tx)if(t.ty==='u'&&t.dir==='owe'&&t.due&&t.due<stop){const c=t.c-repaid(t.id);if(c>0)add(t.due,'Utang to '+t.who,-c,'utang')}
-  /* a sweldo already logged up to 3 days early, or marked as already in the balance, isn't counted twice */
-  if(cfg?.pay)for(let m=now.slice(0,7);m<=end.slice(0,7);m=addMo(m,1))for(const d of paydaysIn(m))
-    if(d>=now&&d<=end&&cfg.got!==d&&!tx.some(t=>t.ty==='i'&&t.cat==='Salary'&&t.d>=plusD(d,-3)&&t.d<=d))add(d,'Sweldo',cfg.pay,'pay');
+  for(const d of sweldos(now,end))add(d,'Sweldo',cfg.pay,'pay');
   ev.sort((a,b)=>a.d.localeCompare(b.d)||b.c-a.c);
   const D=everyday(now),today0=tx.filter(t=>spends(t)&&t.d===now&&!t.bill).reduce((s,t)=>s+mine(t),0),pts=[];let c=start;
   for(let i=0;i<=KD;i++){const d=plusD(now,i);c-=i?D.c:Math.max(0,D.c-today0);for(const e of ev)if(e.d===d)c+=e.c;pts.push(c)}
@@ -960,7 +1007,7 @@ function render(){
   $('#total').innerHTML=pb(A?Math.abs(A.pool<0?A.pool:A.left):L.reduce((s,a)=>s+bal(a),0));$('#total').disabled=!A;
   $('#totalLabel').textContent=A?(A.pool<0?'Short before your next sweldo':A.left<0?'Over today’s budget by':'Left to spend today'):L.length?`Total across ${L.length} account${L.length>1?'s':''}`:'Total balance';
   $('#sub').hidden=!A;if(A)$('#sub').textContent=`${A.days} day${A.days>1?'s':''} until sweldo, ${dayName(A.next)}. Tap the amount to see how.`;
-  $('#planRow').hidden=drawSetup()||!ready||!L.length||!!cfg;drawKaya();$('#fQuick').hidden=$('#calSec').hidden=!ready||!L.length;drawCal();if($('#dPay').open)drawPay();
+  $('#planRow').hidden=drawSetup()||!ready||!L.length||!!cfg;drawKaya();$('#fQuick').hidden=$('#calSec').hidden=$('#hvBar').hidden=!ready||!L.length;drawCal();if($('#dPay').open)drawPay();
   drawPlan(A);
   $('#flow').innerHTML=`${A?`<p>Total balance<b class="num">${all}</b></p>`:''}<p>Spent in ${mname(mon).slice(0,3)}<b class="num">${peso(sum(m,'e'))}</b></p><p>Received<b class="num">${peso(sum(m,'i'))}</b></p>`;
   $('#start').hidden=!ready||L.length>0;
@@ -968,7 +1015,7 @@ function render(){
   $$('[data-mo="1"]').forEach(b=>b.disabled=mon>=addMo(today().slice(0,7),12));
   const by={};m.forEach(t=>{if(spends(t))by[t.cat]=(by[t.cat]||0)+mine(t)});
   const cs=Object.entries(by).sort((a,b)=>b[1]-a[1]);
-  drawGraph();
+  drawGraph();drawDash();
   const pm=addMo(mon,-1),cutD=mon===today().slice(0,7)?today().slice(8):'31',prev={};for(const t of tx)if(spends(t)&&t.d.startsWith(pm)&&t.d.slice(8)<=cutD)prev[t.cat]=(prev[t.cat]||0)+mine(t);
   const cmp=tx.some(t=>spends(t)&&t.d.startsWith(pm));
   $('#cats').innerHTML=cs.length?cs.map(([k,v])=>{const d=v-(prev[k]||0);return`<button class="cat ci" data-cat="${esc(k)}">${cico(k)}<span><span class="row"><span>${esc(k)}</span><span class="num">${peso(v)}</span></span><span class="bl2"><span class="bar"><i style="width:${Math.max(2,v/cs[0][1]*100)}%"></i></span>${cmp?`<span class="dl num ${d>0?'late':'mute'}" aria-label="${d?peso(Math.abs(d))+(d>0?' more':' less')+' than last month':'same as last month'}">${d>0?'▲ ':d<0?'▼ ':''}${d?whole(Math.abs(d)):'Same'}</span>`:''}</span>${limits[k]?`<span class="small ${v>limits[k]?'late':'mute'}">${v>limits[k]?peso(v-limits[k])+' over your budget':peso(limits[k]-v)+' left of '+peso(limits[k])}</span>`:''}</span></button>`}).join(''):'<p class="empty">Scan an OR and its total lands here, under the category it belongs to.</p>';
@@ -990,13 +1037,14 @@ function running(m){const n=monthDays(m).length,a=Array(n).fill(0);for(const t o
 let G=null;
 function drawGraph(){
   const now=today(),cur=mon===now.slice(0,7),pm=addMo(mon,-1),A=running(mon),P=running(pm),end=cur?+now.slice(8):A.length,a=A.slice(0,end),had=P.at(-1)>0,v=a.at(-1);
+  const E=cur&&end<A.length?monthEnd(now):null,Q=E?.sure?E.likely:0;
   G=null;$('#graph').hidden=mon>now.slice(0,7)||!(v>0);$('#gTop').innerHTML='';if($('#graph').hidden)return;
   const p=P[Math.min(end,P.length)-1],d=v-p;
   $('#gTop').innerHTML=`<p style="font-weight:600;margin-top:12px">${cur?'Spent so far':'Spent in '+esc(inMonth(mon))}</p><p class="big red num" style="white-space:normal">${pb(v)}</p><p style="font-weight:600">${!had?'':!d?'The same as '+(cur?'this time last month':inMonth(pm)):`${peso(Math.abs(d))} ${d>0?'more':'less'} than ${cur?'this time last month':esc(inMonth(pm))}`}</p>`;
-  const N=Math.max(A.length,had?P.length:0),max=Math.max(v,had?P.at(-1):0),x=i=>(i/(N-1)*338+4).toFixed(1),y=c=>(150-c/max*132).toFixed(1),path=l=>l.map((c,i)=>{if(!i)return'M'+x(0)+' '+y(c);const h=((+x(i-1)+ +x(i))/2).toFixed(1);return`C${h} ${y(l[i-1])} ${h} ${y(c)} ${x(i)} ${y(c)}`}).join('');
+  const N=Math.max(A.length,had?P.length:0),max=Math.max(v,had?P.at(-1):0,Q),x=i=>(i/(N-1)*338+4).toFixed(1),y=c=>(150-c/max*132).toFixed(1),path=l=>l.map((c,i)=>{if(!i)return'M'+x(0)+' '+y(c);const h=((+x(i-1)+ +x(i))/2).toFixed(1);return`C${h} ${y(l[i-1])} ${h} ${y(c)} ${x(i)} ${y(c)}`}).join('');
   G={a,P:had?P:null,x,y,N,pm};
-  const up=had&&y(P.at(-1))<30;
-  $('#graph').innerHTML=`<svg viewBox="0 0 350 176" role="img" aria-label="${esc(`Running total for ${monthLong(mon)}: ${peso(v)} by day ${end}.${had?` ${monthLong(pm)} was at ${peso(p)} by then and ended at ${peso(P.at(-1))}.`:''}`)}"><defs><linearGradient id="gg" gradientUnits="userSpaceOnUse" x1="0" x2="350" y1="0" y2="0"><stop style="stop-color:var(--g1)"/><stop offset="1" style="stop-color:var(--act)"/></linearGradient><linearGradient id="ggf" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="10" y2="150"><stop style="stop-color:var(--act);stop-opacity:.26"/><stop offset="1" style="stop-color:var(--g1);stop-opacity:.02"/></linearGradient></defs><path d="M4 150H346" stroke="var(--line)" stroke-width="1"/><path d="${path(a)}V150H${x(0)}Z" fill="url(#ggf)" stroke="none"/>${had?`<path d="${path(P)}" stroke="var(--g3)" stroke-width="2" stroke-dasharray=".1 6"/><text x="${x(P.length-1)}" y="${up?+y(P.at(-1))-8:+y(P.at(-1))-8}" text-anchor="end">${esc(inMonth(pm))}</text>`:''}<path d="${path(a)}" stroke="url(#gg)" stroke-width="3.5"/><circle cx="${x(end-1)}" cy="${y(v)}" r="6" fill="var(--act)" stroke="var(--bg)" stroke-width="2"/><g id="gx" hidden><path stroke="var(--ink)" stroke-width="1"/></g><text x="4" y="170">1</text>${[15,N].map(n=>`<text x="${x(n-1)}" y="170" text-anchor="${n===N?'end':'middle'}">${n}</text>`).join('')}</svg><p id="gRead" aria-hidden="true"></p>`;
+  const yp=had?+y(P.at(-1)):0,yq=Q?+y(Q):0,ny=c=>c<24?c+20:c-9;let ly=had?ny(yp):0,lq=Q?ny(yq):0;if(had&&Q&&Math.abs(yp-yq)<34){const u=Math.max(12,Math.min(yp,yq)-10),d=Math.min(143,Math.max(yp,yq)+20);[lq,ly]=yq<=yp?[u,d]:[d,u]}
+  $('#graph').innerHTML=`<svg viewBox="0 0 350 176" role="img" aria-label="${esc(`Running total for ${monthLong(mon)}: ${peso(v)} by day ${end}.${had?` ${monthLong(pm)} was at ${peso(p)} by then and ended at ${peso(P.at(-1))}.`:''}${Q?` Likely to end at about ${whole(Q)}.`:''}`)}"><defs><linearGradient id="gg" gradientUnits="userSpaceOnUse" x1="0" x2="350" y1="0" y2="0"><stop style="stop-color:var(--g1)"/><stop offset="1" style="stop-color:var(--act)"/></linearGradient><linearGradient id="ggf" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="10" y2="150"><stop style="stop-color:var(--act);stop-opacity:.26"/><stop offset="1" style="stop-color:var(--g1);stop-opacity:.02"/></linearGradient></defs><path d="M4 150H346" stroke="var(--line)" stroke-width="1"/><path d="${path(a)}V150H${x(0)}Z" fill="url(#ggf)" stroke="none"/>${had?`<path d="${path(P)}" stroke="var(--g3)" stroke-width="2" stroke-dasharray=".1 6"/><text x="346" y="${ly}" text-anchor="end">${esc(inMonth(pm))}</text>`:''}${Q?`<path d="M${x(end-1)} ${y(v)}L${x(A.length-1)} ${yq}" stroke="var(--act)" stroke-width="2.5" stroke-dasharray="6 6"/><circle cx="${x(A.length-1)}" cy="${yq}" r="4.500" fill="var(--bg)" stroke="var(--act)" stroke-width="2.5"/><text x="346" y="${lq}" text-anchor="end" style="fill:var(--ink)">Likely ${whole(Q)}</text>`:''}<path d="${path(a)}" stroke="url(#gg)" stroke-width="3.5"/><circle cx="${x(end-1)}" cy="${y(v)}" r="6" fill="var(--act)" stroke="var(--bg)" stroke-width="2"/><g id="gx" hidden><path stroke="var(--ink)" stroke-width="1"/></g><text x="4" y="170">1</text>${[15,N].map(n=>`<text x="${x(n-1)}" y="170" text-anchor="${n===N?'end':'middle'}">${n}</text>`).join('')}</svg><p id="gRead" aria-hidden="true"></p>`;
 }
 /* touch or point at the graph to read any day */
 $('#graph').onpointermove=$('#graph').onpointerdown=e=>{
@@ -1005,6 +1053,159 @@ $('#graph').onpointermove=$('#graph').onpointerdown=e=>{
   $('#gRead').textContent=`By day ${i+1}: `+[i<G.a.length?`${inMonth(mon)} ${peso(G.a[i])}`:'',q?`${inMonth(G.pm)} ${peso(G.P[i])}`:''].filter(Boolean).join(', ');
 };
 $('#graph').onpointerleave=()=>{if(G){$('#gx')?.setAttribute('hidden','');$('#gRead').textContent=''}};
+
+/* dashboard: Overview, Stats and Forecast */
+let hv='over',flowM='';
+function view(v){hv=v;for(const k of['over','stats','fore'])$('#h-'+k).hidden=k!==v;$$('#hvBar button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.hv===v))}
+const add=l=>l.reduce((s,t)=>s+mine(t),0),isBill=t=>!!t.bill||t.cat==='Loan payments',gapD=(a,b)=>Math.round((at(b)-at(a))/864e5);
+const oddSay=l=>`Not counting ${l.map(t=>(t.m||t.cat)+' '+whole(mine(t))).join(', ')}, which looks like a one-time buy.`;
+const kilo=c=>{const p=c/100,f=(v,u)=>(v<10?v.toFixed(1).replace(/\.0$/,''):Math.round(v))+u;return p<999.5?String(Math.round(p)):p<999500?f(p/1e3,'k'):f(p/1e6,'M')};
+
+/* where this month is heading: spent so far + bills still unpaid + your usual day for each day left */
+function monthEnd(now=today()){
+  const m=now.slice(0,7),stop=addMo(m,1)+'-01',end=plusD(stop,-1),H=habit(now),E=everyday(now),S=tx.filter(t=>spends(t)&&t.d.startsWith(m)),spent=add(S);
+  const due=bills.flatMap(b=>unpaid(b,stop)),owe=due.reduce((s,u)=>s+u.b.c,0),rest=gapD(now,end),day0=add(S.filter(t=>t.d===now&&!t.bill));
+  const more=E.c?Math.max(0,E.c-day0)+E.c*rest:0,likely=spent+owe+more;
+  /* 8 times out of 10 it should land inside this range: your days vary, and the average itself is a guess */
+  const wide=!E.own&&H.n>=14?1.28*H.sd*Math.sqrt(rest+rest*rest/H.n):0,lo=Math.round(Math.max(spent+owe,likely-wide)),hi=Math.round(likely+wide);
+  const cats={},c=k=>cats[k]??={now:0,more:0};for(const t of S)c(t.cat).now+=mine(t);for(const u of due)c(u.b.cat||(u.b.k==='loan'?'Loan payments':'Bills and utilities')).more+=u.b.c;
+  if(H.c)for(const k in H.by)c(k).more+=Math.round(more*H.by[k]/H.c);
+  const got=tx.filter(t=>t.ty==='i'&&t.d.startsWith(m)).reduce((s,t)=>s+t.c,0),come=sweldos(now,end).length*(cfg?.pay||0);
+  return{m,end,rest,spent,due,owe,more,likely,wide:wide>0,lo,hi,cats,got,come,inn:got+come,E,H,sure:E.c>0};
+}
+function nextMonth(now=today()){
+  const m=addMo(now.slice(0,7),1),D=monthDays(m),E=everyday(now),due=dueIn(m).filter(u=>u.b),owe=due.reduce((s,u)=>s+u.c,0),day=E.c*D.length;
+  return{m,due,owe,day,out:owe+day,inn:sweldos(D[0],D.at(-1)).length*(cfg?.pay||0),E};
+}
+/* how long the money lasts if no sweldo comes, up to 2 years */
+function runway(now=today()){
+  const F=forecast(now),end=plusD(now,730),by={};let c=F.start;if(!F.D.c&&!bills.length)return null;
+  for(const b of bills)for(const u of unpaid(b,end)){const d=u.d<now?now:u.d;by[d]=(by[d]||0)+b.c}
+  for(const e of F.ev)if(e.k==='utang')by[e.d]=(by[e.d]||0)-e.c;
+  const t0=add(tx.filter(t=>spends(t)&&t.d===now&&!t.bill));
+  for(let i=0,d=now;i<730;i++,d=plusD(d,1)){c-=(i?F.D.c:Math.max(0,F.D.c-t0))+(by[d]||0);if(c<0)return{n:i,d}}
+  return{n:730,d:''};
+}
+/* money in and out for up to 6 months. The current month also has what is likely still to come. */
+function flows(now=today()){
+  const m0=now.slice(0,7),f=(tx.at(-1)?.d||now).slice(0,7),out=[];
+  for(let i=5;i>=0;i--){const m=addMo(m0,-i);if(m<f)continue;const l=tx.filter(t=>t.d.startsWith(m));out.push({m,inn:l.filter(t=>t.ty==='i').reduce((s,t)=>s+t.c,0),out:add(l.filter(spends)),inn2:0,out2:0})}
+  const E=monthEnd(now),x=out.at(-1);if(x){x.inn2=E.come;x.out2=E.sure||E.owe?E.owe+E.more:0}
+  return out;
+}
+/* usual spending for each day of the week, over the last 8 weeks */
+function weekdays(now=today()){
+  const f=tx.at(-1)?.d||now,from=f>plusD(now,-56)?f:plusD(now,-56),n=gapD(from,now);if(n<14)return{n,v:null};
+  const odd=habit(now).odd,s=Array(7).fill(0),k=Array(7).fill(0);for(let i=0;i<n;i++)k[at(plusD(from,i)).getDay()]++;
+  for(const t of tx)if(spends(t)&&!isBill(t)&&t.d>=from&&t.d<now&&!odd.includes(t))s[at(t.d).getDay()]+=mine(t);
+  return{n,v:s.map((c,i)=>Math.round(c/k[i]))};
+}
+function stores(m){
+  const by={};for(const t of tx)if(spends(t)&&!isBill(t)&&t.d.startsWith(m)&&t.m){const g=by[t.m.trim().toLowerCase()]??={n:t.m.trim(),c:0,k:0,cat:t.cat};g.c+=mine(t);g.k++}
+  return Object.values(by).sort((a,b)=>b.c-a.c).slice(0,5);
+}
+/* total balance at the end of each of the last 90 days, worked back from today */
+function history(now=today()){
+  const L=live(),ids=L.map(a=>a.id),by={};let c=L.reduce((s,a)=>s+bal(a),0);
+  for(const t of tx){const e=ids.reduce((s,i)=>s+eff(t,i),0);if(t.d>now)c-=e;else if(e)by[t.d]=(by[t.d]||0)+e}
+  const f=tx.at(-1)?.d||now,from=f>plusD(now,-89)?f:plusD(now,-89),out=[];
+  for(let d=now;d>=from;d=plusD(d,-1)){out.unshift({d,c});c-=by[d]||0}
+  return out;
+}
+/* when a target is reached if you keep saving the way you have for the last 90 days */
+function eta(g,now=today()){
+  const rem=g.c-saved(g);if(rem<=0)return{done:true};
+  const l=tx.filter(t=>t.ty==='g'&&t.goal===g.id&&t.d<=now),f=l.at(-1)?.d;if(!f||gapD(f,now)<14)return null;
+  const from=f>plusD(now,-90)?f:plusD(now,-90),net=l.filter(t=>t.d>=from).reduce((s,t)=>s+(t.dir==='in'?t.c:-t.c),0),n=Math.max(30,gapD(from,now));
+  if(net<=0)return{rem,rate:0};const days=Math.ceil(rem/net*n);return{rem,rate:net/n*30,d:days>36500?'':plusD(now,days)};
+}
+/* what's worth knowing today, most urgent first */
+function headsUp(now=today(),E=monthEnd(now)){
+  const o=[],m=now.slice(0,7),pm=addMo(m,-1),S=(p,cut)=>{const x={};for(const t of tx)if(spends(t)&&!isBill(t)&&t.d.startsWith(p)&&t.d.slice(8)<=cut)x[t.cat]=(x[t.cat]||0)+mine(t);return x};
+  if(K&&K.first>=0)o.push({t:'bad',v:'fore',i:'M12 8v5M12 17h.01M10.3 4 2.8 17.5A2 2 0 0 0 4.500 20.500h15a2 2 0 0 0 1.700-3L13.700 4a2 2 0 0 0-3.400 0z',b:`You may run short ${K.first?'on '+shortDay(K.day(K.first)):'today'}`,s:`By about ${whole(K.gap)}${K.next?', before your '+shortDay(K.next)+' sweldo':''}.`});
+  const lim=Object.keys(limits).map(k=>({k,x:E.cats[k]||{now:0,more:0}})).map(q=>({...q,l:q.x.now+(E.sure?q.x.more:0)-limits[q.k]})).filter(q=>q.l>0&&(q.x.now>limits[q.k]||q.l>limits[q.k]*.05)).sort((a,b)=>b.l-a.l).slice(0,2);
+  for(const q of lim)o.push(q.x.now>limits[q.k]?{t:'bad',c:q.k,b:`${q.k} is over budget`,s:`${peso(q.x.now-limits[q.k])} over your ${whole(limits[q.k])} for ${inMonth(m)}.`}:{t:'bad',c:q.k,b:`${q.k} may go over budget`,s:`Heading for ${whole(q.x.now+q.x.more)}. Your budget is ${whole(limits[q.k])}.`});
+  const C=S(m,now.slice(8)),Q=S(pm,now.slice(8)),up=Object.keys(C).filter(k=>Q[k]>0&&!lim.some(q=>q.k===k)).map(k=>({k,d:C[k]-Q[k],p:Math.round((C[k]/Q[k]-1)*100)})).filter(x=>x.d>=50000&&x.p>=30).sort((a,b)=>b.d-a.d)[0];
+  if(up)o.push({c:up.k,b:`${up.k} is up ${up.p>300?whole(up.d):up.p+'%'}`,s:`${peso(C[up.k])} so far. It was ${peso(Q[up.k])} by this day in ${inMonth(pm)}.`});
+  const big=tx.filter(t=>spends(t)&&!isBill(t)&&t.d<=now&&t.d>plusD(now,-7)&&mine(t)>=50000).map(t=>{const l=tx.filter(x=>x!==t&&spends(x)&&!isBill(x)&&x.cat===t.cat&&x.d<=t.d&&x.d>=plusD(t.d,-90));return{t,a:add(l)/l.length,n:l.length}}).filter(x=>x.n>=4&&mine(x.t)>=3*x.a).sort((a,b)=>mine(b.t)-mine(a.t))[0];
+  if(big)o.push({x:big.t.id,c:big.t.cat,b:`${big.t.m||big.t.cat} was bigger than usual`,s:`${peso(mine(big.t))} on ${shortDay(big.t.d)}. You usually spend about ${whole(big.a)} at a time on ${big.t.cat}.`});
+  for(const g of goals){const e=eta(g,now);if(g.by&&g.by>now&&e&&!e.done&&(!e.d||e.d>g.by)){o.push({v:'fore',i:'M6 21V4M6 5h11l-2.500 4L17 13H6',b:`${g.n} is behind`,s:e.d?`At this pace you reach it in ${monthLong(e.d.slice(0,7))}, after your ${monthLong(g.by.slice(0,7))} target.`:'Nothing has been saved to it lately.'});break}}
+  const last=running(pm).at(-1);if(E.sure&&last&&(tx.at(-1)?.d||now)<=pm+'-03'&&E.hi<last)o.push({t:'yes',v:'stats',i:'M5 12l5 5L20 7',b:`On track to spend less than ${inMonth(pm)}`,s:`About ${whole(E.likely)}, down from ${whole(last)}.`});
+  return o.slice(0,4);
+}
+
+const R2=(i,a,b)=>`<div class="row"><span>${i?`<i class="${i}"></i>`:''}<span>${a}</span></span><b class="num">${b}</b></div>`;
+/* the one month-end picture, used on Overview and Forecast */
+function heading(E){
+  const t=E.likely||1,seg=[['c1',E.spent],['c2',E.owe],['c3',E.more]].filter(x=>x[1]>0);
+  return`<p style="font-weight:600;margin-top:10px">${E.sure?'You’ll likely spend':'Spent, plus bills still due'}</p><p class="big red num" style="white-space:normal">${whole(E.likely)}</p>${E.wide&&E.hi-E.lo>E.likely*.02?`<p class="small mute">Most likely between ${whole(E.lo)} and ${whole(E.hi)}</p>`:''}<div class="stk" aria-hidden="true">${seg.map(([c,v])=>`<i class="${c}" style="flex:${(v/t).toFixed(4)} 1 0"></i>`).join('')}</div><div class="lg2">${R2('c1','Spent so far',peso(E.spent))}${E.owe?R2('c2',`${E.due.length} bill${E.due.length>1?'s':''} still to pay`,peso(E.owe)):''}${E.more?R2('c3',`Everyday, ${E.rest?E.rest+' more day'+(E.rest>1?'s':''):'rest of today'}`,'about '+whole(E.more)):''}</div>`;
+}
+function drawDash(){
+  const on=ready&&live().length>0,now=today(),m=now.slice(0,7);$('#tiles').hidden=$('#mSec').hidden=!on;if(!on){view('over');$('#hSec').hidden=true;return}
+  const E=monthEnd(now),H=E.H,wait=Math.max(1,7-H.n),name=inMonth(m),keep=E.inn-E.likely,inMo=tx.some(t=>t.d.startsWith(m));
+  /* overview: month end */
+  $('#mSec').hidden=!(E.spent||E.owe);$('#mT').textContent='End of '+name;
+  $('#mTop').innerHTML=heading(E)+(E.sure?'':`<p class="small mute" style="margin-top:8px">Everyday spending is added once you have a week of entries. ${wait} more day${wait>1?'s':''} to go.</p>`);
+  /* overview: four numbers */
+  const pm=addMo(m,-1),f=tx.at(-1)?.d||now,H0=pm+'-01'>=f?add(tx.filter(t=>spends(t)&&!t.bill&&t.d.startsWith(pm)))/monthDays(pm).length:0,W=runway(now),pct=E.got>0?Math.round((E.got-E.spent)/E.got*100):null;
+  const avg=E.E.c,df=H0?Math.round((avg/H0-1)*100):0,tile=(v,n,b,w,c='')=>`<button data-hv="${v}"><span>${n}</span><div><b class="num">${b}</b><small class="${c}">${w}</small></div></button>`;
+  $('#tiles').innerHTML=tile('stats','Everyday spending',avg?whole(avg):'—',avg?E.E.own?'a day, your own number':'a day'+(H0&&df?`, ${Math.abs(df)}% ${df>0?'more':'less'} than ${esc(inMonth(pm))}`:', bills not counted'):`Ready in ${wait} day${wait>1?'s':''} of logging`)
+    +tile('stats','Kept this month',pct===null?'—':(pct<0?'−':'')+Math.abs(pct)+'%',pct===null?'No money logged in yet':pct<0?`${whole(E.spent-E.got)} more went out`:`${whole(E.got-E.spent)} of what came in`,pct===null?'':pct<0?'late':'ok')
+    +(K?tile('fore','Lowest in 60 days',K.pts[K.low]<0?'−'+whole(-K.pts[K.low]):whole(K.pts[K.low]),K.low?'on '+shortDay(K.day(K.low)):'today',K.pts[K.low]<0?'late':''):tile('fore','Lowest in 60 days','—','Add your sweldo or a bill'))
+    +tile('fore','Without sweldo',!W?'—':W.n>=730?'2+ years':W.n<60?W.n+' day'+(W.n===1?'':'s'):(W.n/30.4).toFixed(1).replace(/\.0$/,'')+' months',!W?'Add a bill or log a week':W.n>=730?'your money would last':`until ${shortDay(W.d)}${W.d.slice(0,4)===now.slice(0,4)?'':', '+W.d.slice(0,4)}`,W&&W.n<15?'late':'');
+  const h=headsUp(now,E);$('#hSec').hidden=!h.length;
+  $('#heads').innerHTML=h.map(x=>`<button class="item ${x.t||''}" ${x.x?`data-tx="${esc(x.x)}"`:x.c?`data-cat="${esc(x.c)}"`:`data-hv="${x.v}"`}>${x.c?cico(x.c):`<span class="tile" aria-hidden="true">${svg(x.i)}</span>`}<div><b>${esc(x.b)}</b><span class="small mute">${esc(x.s)}</span></div></button>`).join('');
+  drawFlows(now);drawStats(now);
+  /* forecast: this month by category */
+  $('#pT').textContent='The rest of '+name;
+  const C=Object.entries(E.cats).map(([k,x])=>({k,...x,all:x.now+x.more})).filter(x=>x.all>0).sort((a,b)=>b.all-a.all),top=Math.max(...C.map(x=>Math.max(x.all,limits[x.k]||0)),1);
+  $('#pTop').innerHTML=C.length?(E.inn?`<div class="sums" style="margin-top:8px">${R2('','Came in so far',peso(E.got))}${E.come?R2('','Sweldo still to come','+'+peso(E.come)):''}${R2('',E.sure?'Likely spending':'Spent and bills due','−'+whole(E.likely))}<div class="row end"><span>${keep>=0?'Likely kept':'Likely short'}</span><b class="num ${keep<0?'late':''}">${whole(Math.abs(keep))}</b></div></div>`:'')+`<p class="group2">Where each category is heading</p><p class="leg"><i class="c1"></i><span>So far</span><i class="c3"></i><span>Still to come</span></p>`:'<p class="empty">Log what you spend and this shows where the month is heading.</p>';
+  $('#pCats').innerHTML=C.slice(0,8).map(x=>{const l=limits[x.k],ov=l&&x.all>l;return`<button class="cat ${ov?'over':''}" data-cat="${esc(x.k)}"><span class="row"><span style="display:flex;align-items:center;gap:10px">${cico(x.k)}${esc(x.k)}</span><span class="num">${whole(x.all)}</span></span><span class="bar"><i style="width:${x.now/top*100}%"></i>${x.more?`<i style="width:${x.more/top*100}%"></i>`:''}</span><span class="small ${ov?'late':'mute'}">${peso(x.now)} so far${l?ov?`. About ${whole(x.all-l)} over your ${whole(l)} budget`:`. Within your ${whole(l)} budget`:''}</span></button>`}).join('');
+  /* forecast: next month */
+  const N=nextMonth(now);$('#nSec').hidden=!N.out&&!N.inn;$('#nT').textContent=monthLong(N.m);
+  $('#nTop').innerHTML=`<div class="sums" style="margin-top:8px">${N.inn?R2('','Sweldo','+'+peso(N.inn)):''}${N.owe?R2('',`${N.due.length} bill${N.due.length>1?'s':''} and loans`,'−'+peso(N.owe)):''}${N.day?R2('','Everyday spending','−'+whole(N.day)):''}<div class="row end"><span>${!N.inn?'Likely going out':N.inn>=N.out?'Likely left over':'Likely short'}</span><b class="num ${N.inn&&N.inn<N.out?'late':''}">${whole(N.inn?Math.abs(N.inn-N.out):N.out)}</b></div></div>${N.inn?'':'<p class="small mute">Add your sweldo amount to see what would be left.</p>'}`;
+  /* forecast: targets and loans */
+  const gl=goals.map(g=>{const e=eta(g,now);return[`data-goal="${esc(g.id)}"`,g.n,e?.done?'Reached':e?.d?monthLong(e.d.slice(0,7)):'—',e?.done?`You saved ${whole(saved(g))}.`:!e?'Needs two weeks of saving before a date can be worked out.':e.d?`Saving about ${whole(e.rate)} a month, ${whole(e.rem)} to go.`:'Nothing has been saved to it lately.']});
+  const ln=bills.filter(b=>b.k==='loan').map(b=>{const u=unpaid(b,'2200-01-01');return[`data-bill="${esc(b.id)}"`,b.n,u.length?monthLong(u.at(-1).per):'Paid',u.length?`Last payment, after ${u.length} more of ${whole(b.c)}.`:'Fully paid.']});
+  $('#gSec').hidden=!gl.length&&!ln.length;$('#gList').innerHTML=[...gl,...ln].map(([d,n,v,w])=>`<button class="item" ${d}><div><b>${esc(n)}</b><span class="small mute">${esc(w)}</span></div><span class="num">${esc(v)}</span></button>`).join('');
+  $('#pHow').textContent=`These are estimates from what you logged, not promises. Everyday spending uses ${E.E.own?'the daily amount you set in your sweldo setup':'your average over the last 30 days'}${avg?', '+whole(avg)+' a day':''}. Bills and loans use the amounts and dates you entered.${E.E.odd?' '+oddSay(E.E.odd):''}${E.wide?' The month should end inside the range about 8 times out of 10.':''} The more you log, the closer it gets.`;
+}
+function drawFlows(now=today()){
+  const F=flows(now),max=Math.max(...F.flatMap(x=>[x.inn+x.inn2,x.out+x.out2]),1),h=v=>(v/max*128).toFixed(1),sel=F.find(x=>x.m===flowM)||F.at(-1);
+  $('#fSec').hidden=!F.some(x=>x.inn||x.out);if($('#fSec').hidden)return;
+  const d=sel.inn-sel.out,cur=sel.m===now.slice(0,7),full=F.filter(x=>x.m!==now.slice(0,7)&&x.inn);
+  $('#flows').innerHTML=`<div class="sums" style="margin-top:8px"><p class="group2" style="padding-top:6px">${esc(monthLong(sel.m))}${cur?' so far':''}</p>${R2('c1','Came in',peso(sel.inn))}${R2('co','Went out',peso(sel.out))}<div class="row end"><span>${d>=0?'Kept':'Overspent'}</span><b class="num ${d<0?'late':''}">${peso(Math.abs(d))}</b></div></div><div class="cols">${F.map(x=>{const b=(c,v,c2,v2)=>`<i>${v2?`<u class="${c2}" style="height:${h(v2)}px"></u>`:''}${v?`<u class="${c}" style="height:${h(v)}px"></u>`:''}</i>`;return`<button data-fm="${x.m}" aria-pressed="${x===sel}" aria-label="${esc(`${monthLong(x.m)}: ${peso(x.inn)} came in, ${peso(x.out)} went out`)}"><span class="pr">${b('c1',x.inn,'c3',x.inn2)}${b('co',x.out,'cq',x.out2)}</span>${esc(at(x.m+'-01').toLocaleDateString('en-PH',{month:'short'}))}</button>`}).join('')}</div>${F.at(-1).inn2||F.at(-1).out2?'<p class="leg"><i class="c3"></i><span>Likely still to come</span></p>':''}${full.length>1?`<p class="small mute" style="margin-top:10px">In full months you kept ${whole(Math.abs(full.reduce((s,x)=>s+x.inn-x.out,0)/full.length)).replace('₱',full.reduce((s,x)=>s+x.inn-x.out,0)<0?'−₱':'₱')} a month on average.</p>`:''}`;
+}
+$('#flows').onclick=e=>{const b=e.target.closest('[data-fm]');if(b){flowM=b.dataset.fm;drawFlows();$(`[data-fm="${flowM}"]`).focus({preventScroll:true})}};
+let B=null;
+function drawStats(now=today()){
+  /* shares of the month picked */
+  const by={};for(const t of tx)if(spends(t)&&t.d.startsWith(mon))by[t.cat]=(by[t.cat]||0)+mine(t);
+  const cs=Object.entries(by).sort((a,b)=>b[1]-a[1]),all=cs.reduce((s,x)=>s+x[1],0),pc=v=>{const p=v/all*100;return p<1?'<1%':Math.round(p)+'%'};
+  $('#donut').innerHTML='';if(cs.length>1){
+    const four=cs.length>5?[...cs.slice(0,4),['~',cs.slice(4).reduce((s,x)=>s+x[1],0)]]:cs,col=k=>k==='~'?'var(--mute)':(ICO[k]||ICO.Other).c,r=46,L=2*Math.PI*r;let at0=0;
+    $('#donut').innerHTML=`<div class="dn"><svg viewBox="0 0 120 120" aria-hidden="true">${four.map(([k,v])=>{const w=v/all*L,x=`<circle cx="60" cy="60" r="${r}" stroke="${col(k)}" stroke-width="17" stroke-linecap="butt" stroke-dasharray="${Math.max(1,w-2.500).toFixed(2)} ${L.toFixed(2)}" stroke-dashoffset="${(-at0).toFixed(2)}" transform="rotate(-90 60 60)"/>`;at0+=w;return x}).join('')}<text x="60" y="60" text-anchor="middle" font-size="21">${pc(cs[0][1])}</text><text x="60" y="76" text-anchor="middle" font-size="10.500" style="fill:var(--mute)">biggest</text></svg><div class="lg2">${four.map(([k,v])=>`<div class="row"><span><i style="background:${col(k)}"></i><span>${k==='~'?cs.length-4+' others':esc(k)}</span></span><b class="num">${pc(v)}</b></div>`).join('')}</div></div>`}
+  /* week */
+  const W=weekdays(now),D=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'];$('#wSec').hidden=!tx.some(spends);
+  if(W.v&&Math.max(...W.v)>0){const mx=Math.max(...W.v),hi=W.v.indexOf(mx),lo=W.v.indexOf(Math.min(...W.v)),full=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];
+    $('#week').innerHTML=`<p style="font-weight:600;margin-top:10px">You spend the most on ${full[hi]}s, about ${whole(mx)}. ${full[lo]}s are the lightest.</p><div class="cols wk">${W.v.map((v,i)=>`<div class="${i===hi?'top':''}"><small>${kilo(v)}</small><span class="pr"><i><u class="${i===hi?'c1':'c4'}" style="height:${Math.max(3,v/mx*94).toFixed(1)}px"></u></i></span>${D[i]}</div>`).join('')}</div><p class="small mute" style="margin-top:8px">Average in pesos over the last ${Math.round(W.n/7)} weeks, bills not counted.</p>`}
+  else $('#week').innerHTML=`<p class="empty">This shows which days you spend most. It needs two weeks of entries${W.n?`, so ${14-W.n} more day${14-W.n===1?'':'s'}`:''}.</p>`;
+  /* stores */
+  const S=stores(mon);$('#sSec').hidden=!S.length;$('#stores').innerHTML=S.map(x=>`<button class="item" data-store="${esc(x.n)}">${cico(x.cat)}<div><b>${esc(x.n)}</b><span class="small mute">${x.k} time${x.k>1?'s, about '+whole(x.c/x.k)+' each':''}</span></div><span class="num">${peso(x.c)}</span></button>`).join('');
+  /* balance */
+  const H=history(now);B=null;$('#bSec').hidden=H.length<2;if(H.length<2)return;
+  const v=H.map(x=>x.c),mn=Math.min(...v),mx=Math.max(...v),pad=(mx-mn||Math.abs(mx)||1)*.08,lo=mn-pad,hi=mx+pad,n=H.length-1,x=i=>(i/n*338+4).toFixed(1),y=c=>(134-(c-lo)/(hi-lo)*118).toFixed(1),d=v[n]-v[0],p=v.map((c,i)=>i?`H${x(i)}V${y(c)}`:`M${x(0)} ${y(c)}`).join('');
+  B={H,x,n};
+  $('#bTop').innerHTML=`<p class="big red num" style="white-space:normal">${pb(v[n])}</p><p style="font-weight:600">${d?`${d>0?'Up':'Down'} ${peso(Math.abs(d))} since ${esc(shortDay(H[0].d))}`:'The same as on '+esc(shortDay(H[0].d))}</p>`;
+  $('#bGraph').innerHTML=`<svg viewBox="0 0 350 160" role="img" aria-label="${esc(`Total balance from ${dayName(H[0].d)} to today. Lowest ${peso(mn)}, highest ${peso(mx)}, now ${peso(v[n])}.`)}"><defs><linearGradient id="bgf" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="10" y2="140"><stop style="stop-color:var(--act);stop-opacity:.26"/><stop offset="1" style="stop-color:var(--g1);stop-opacity:.02"/></linearGradient></defs><path d="${p}V138H${x(0)}Z" fill="url(#bgf)" stroke="none"/><path d="M4 138H342" stroke="var(--line)" stroke-width="1"/><path d="${p}" stroke="var(--act)" stroke-width="2.500"/><circle cx="${x(n)}" cy="${y(v[n])}" r="5.500" fill="var(--act)" stroke="var(--bg)" stroke-width="2"/><g id="bx" hidden><path stroke="var(--ink)" stroke-width="1"/></g><text x="4" y="156">${esc(shortDay(H[0].d))}</text><text x="342" y="156" text-anchor="end">Today</text></svg>`;
+  $('#bRead').textContent='';
+}
+$('#bGraph').onpointermove=$('#bGraph').onpointerdown=e=>{
+  if(!B)return;const b=$('#bGraph svg').getBoundingClientRect(),i=Math.max(0,Math.min(B.n,Math.round(((e.clientX-b.left)/b.width*350-4)/338*B.n)));
+  $('#bx').removeAttribute('hidden');$('#bx path').setAttribute('d',`M${B.x(i)} 10V138`);$('#bRead').textContent=dayName(B.H[i].d)+': '+peso(B.H[i].c);
+};
+$('#bGraph').onpointerleave=()=>{$('#bx')?.setAttribute('hidden','');$('#bRead').textContent=''};
+$('#stores').onclick=e=>{const b=e.target.closest('[data-store]');if(b){$('#q').value=b.dataset.store;$('#fcat').value='';hk='';shown=200;drawList();go('history')}};
 
 let K=null;
 function drawKaya(){
@@ -1018,7 +1219,7 @@ function drawKaya(){
   F.x=x;
   $('#kGraph').innerHTML=`<svg viewBox="0 0 350 160" role="img" aria-label="${esc(`Money you can use over the next 60 days. ${peso(pts[0])} today, lowest ${peso(min)} on ${dayName(day(low))}, ${peso(pts[KD])} on ${dayName(F.end)}.`)}">${bad?`<defs><clipPath id="kz"><rect x="0" y="${z}" width="350" height="${160-z}"/></clipPath></defs><path d="${line}V${z}H${x(0)}Z" clip-path="url(#kz)" fill="var(--bad)" fill-opacity=".16" stroke="none"/>`:''}<defs><linearGradient id="kg" gradientUnits="userSpaceOnUse" x1="0" x2="350" y1="0" y2="0"><stop style="stop-color:var(--g1)"/><stop offset="1" style="stop-color:var(--act)"/></linearGradient><linearGradient id="kgf" gradientUnits="userSpaceOnUse" x1="0" x2="0" y1="10" y2="150"><stop style="stop-color:var(--act);stop-opacity:.26"/><stop offset="1" style="stop-color:var(--g1);stop-opacity:.02"/></linearGradient></defs>${bad?'':`<path d="${line}V${z}H${x(0)}Z" fill="url(#kgf)" stroke="none"/>`}<path d="M4 ${z}H316" stroke="var(--line)" stroke-width="1"/><text x="322" y="${z+4}">₱0</text><path d="${line}" stroke="url(#kg)" stroke-width="3" stroke-linejoin="round"/>${bad?`<path d="${line}" clip-path="url(#kz)" stroke="var(--bad)" stroke-width="3" stroke-linejoin="round"/>`:''}<circle cx="${x(pick)}" cy="${y(pts[pick])}" r="6" fill="var(--${bad?'bad':'act'})" stroke="var(--bg)" stroke-width="2"/><g id="kx" hidden><path stroke="var(--ink)" stroke-width="1"/></g><text x="4" y="156">Today</text><text x="316" y="156" text-anchor="end">${esc(shortDay(F.end))}</text></svg>`;
   $('#kRead').textContent='';$('#kPay').hidden=pay;
-  $('#kNote').textContent=[pay?'':'Your sweldo isn’t counted yet, so this only shows money going out.',F.D.c?`Counts ${peso(F.D.c)} a day for everyday spending${F.D.own?'':', your average so far'}.`:'Everyday spending isn’t counted yet. Type your usual amount in the sweldo setup, or log entries for a week.'].filter(Boolean).join(' ');
+  $('#kNote').textContent=[pay?'':'Your sweldo isn’t counted yet, so this only shows money going out.',F.D.c?`Counts ${peso(F.D.c)} a day for everyday spending${F.D.own?'':', your average so far'}.${F.D.odd?` ${oddSay(F.D.odd)}`:''}`:'Everyday spending isn’t counted yet. Type your usual amount in the sweldo setup, or log entries for a week.'].filter(Boolean).join(' ');
   if($('#dKaya').open)drawKList();
 }
 function drawKList(){
@@ -1164,7 +1365,7 @@ function drawPlan(A){
   const o=owed();$('#owedSec').hidden=!o.length;$('#owedSum').textContent=peso(o.reduce((s,p)=>s+p.sum,0));
   $('#owed').innerHTML=people(o,'owe');
 }
-function go(t){tab=t;if(t==='account')drawAccount();for(const k of['home','history','plan','accounts','account'])$('#v-'+k).hidden=k!==t;$$('nav [data-tab]').forEach(b=>b.dataset.tab===(t==='account'?'accounts':t)?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0)}
+function go(t){if(t==='home')view('over');tab=t;if(t==='account')drawAccount();for(const k of['home','history','plan','accounts','account'])$('#v-'+k).hidden=k!==t;$$('nav [data-tab]').forEach(b=>b.dataset.tab===(t==='account'?'accounts':t)?b.setAttribute('aria-current','page'):b.removeAttribute('aria-current'));scrollTo(0,0)}
 function toast(m,undo){clearTimeout(toastT);undoFn=undo;$('#toast span').textContent=m;$('#toast button').hidden=!undo;$('#toast').hidden=false;toastT=setTimeout(()=>$('#toast').hidden=true,undo?7000:3500)}
 
 /* calendar: what was spent each day, what is due, and sweldo */
@@ -1959,6 +2160,7 @@ document.addEventListener('click',e=>{
   if($('#dDay').open&&g('#dyBody [data-pay],#dyBody [data-iowe],#dyBody [data-tx]'))$('#dDay').close();
   if(b=g('[data-day]'))openDay(b.dataset.day);
   else if(g('[data-look]')){drawLook();$('#dLook').showModal()}
+  else if(b=g('[data-hv]')){view(b.dataset.hv);scrollTo(0,0)}
   else if(b=g('[data-tab]'))go(b.dataset.tab);
   else if(g('[data-add]'))openTx();
   else if(b=g('[data-bud]')){mon=today().slice(0,7);$('#q').value='';$('#fcat').value=b.dataset.bud;hk='';render();go('history')}
