@@ -1,0 +1,7 @@
+.env
+.env.*
+node_modules/
+resibo-backup-*.json
+*.csv
+supabase/.temp/
+designs/
